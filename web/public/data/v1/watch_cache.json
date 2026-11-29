@@ -1,45 +1,45 @@
 {
- "data_end": "2026-11-22",
- "generated": "2026-11-23T15:29:29.094Z",
+ "data_end": "2026-11-28",
+ "generated": "2026-11-29T13:48:31.464Z",
  "briefings": {
   "punjab|responder": {
-   "answer": "November 2026 recorded 777 fire-days (0.3× typical, 3,002 fire-days), and October 2026 recorded 392 fire-days (0.1× typical, 4,904 fire-days). Part of the drop may be fires burning after the satellite pass that are no longer detected. The agentic check verdict is \"Detection issue likely\", with detection times showing a timing shift and MCD64A1 burned area not yet published.",
+   "answer": "November 2026 recorded 1,341 fire-days, which is 0.3× typical and far below the typical 4,130 fire-days. Part of the drop may be fires burning after the satellite pass that are no longer detected. The agentic check verdict is Detection issue likely, with detection times showing a timing shift of 0.04 mean hour shift h.",
    "caveat": "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-13T11:50:40.218Z",
+   "generated": "2026-11-29T13:46:54.056Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "region": "punjab",
       "year": 2026,
       "mode": "longterm",
+      "region": "punjab",
       "month": 11
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–12 only, compared with the same days of baseline years\",\"fire_days\":777,\"range_90\":[732,828],\"typical_fire_days\":3002,\"baselin…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":1341,\"range_90\":[1271,1413],\"typical_fire_days\":413…",
      "result": {
       "region": "Punjab–Haryana",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–12 only, compared with the same days of baseline years",
-      "fire_days": 777,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 1341,
       "range_90": [
-       732,
-       828
+       1271,
+       1413
       ],
-      "typical_fire_days": 3002,
+      "typical_fire_days": 4130,
       "baseline": "2003–2022",
       "ratio_to_typical": 0.3,
-      "percentile": "0th–10th percentile",
+      "percentile": "10th percentile",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 21,
+      "rank_among_years_for_this_month": 22,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 4267,
-       "viirs": 3020
+       "modis": 5898,
+       "viirs": 5171
       },
       "flags": [
        "mtd",
@@ -55,87 +55,16 @@
      }
     },
     {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
-      "month": 10,
-      "region": "punjab",
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":392,\"range_90\":[371,417],\"typical_fire_days\":4904,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.1,\"percentile\":\"below e…",
-     "result": {
-      "region": "Punjab–Haryana",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 392,
-      "range_90": [
-       371,
-       417
-      ],
-      "typical_fire_days": 4904,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.1,
-      "percentile": "below every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 980,
-       "viirs": 1459
-      },
-      "flags": [
-       "provisional",
-       "overpass_timing"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
      "tool": "get_agent_check",
      "args": {
-      "mode": "longterm",
-      "region": "punjab"
+      "year": 2026,
+      "region": "punjab",
+      "month": 11
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":2.119,\"night…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":2.804,\"night…",
      "result": {
       "region": "Punjab–Haryana",
       "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far below normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: detection times shifted",
-        "detection_times": {
-         "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 2.119,
-         "night_share_vs_baseline": 20.802,
-         "mean_hour_shift_h": 0.15,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "not_covered",
-         "share_outside_polar_hours": null,
-         "note": "no geostationary check for this region yet (Himawari for Australia, INSAT for India: future work)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-13T11:49Z"
-       },
        {
         "month": "2026-11",
         "flag": "far below normal",
@@ -143,9 +72,9 @@
         "rule": "R3: detection times shifted",
         "detection_times": {
          "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 3.061,
-         "night_share_vs_baseline": 5.378,
-         "mean_hour_shift_h": 0.14,
+         "aqua_to_viirs_vs_baseline": 2.804,
+         "night_share_vs_baseline": 8.374,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -164,7 +93,7 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-11-13T11:49Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -173,43 +102,43 @@
    ]
   },
   "punjab|scientist": {
-   "answer": "In November 2026 (days 1–12), Punjab–Haryana recorded 777 MODIS-equivalent fire-days (0.3× typical, 90% range 732–828, 0th–10th percentile, rank 21 among years for this month), compared with a typical value of 3,002, while last full month October 2026 recorded 392 fire-days (0.1× typical, 90% range 371–417, below every year in the 2003–2022 baseline, rank 25), compared with a typical value of 4,904 (baseline 2003–2022, values are MODIS-equivalent fire-days). The agentic check verdict for November 2026 is Detection issue likely, based on detection times showing timing_shift (Aqua to VIIRS vs baseline 3.061, mean hour shift 0.14 h, night share vs baseline 5.378), while MCD64A1 burned area is not_yet_published and geostationary is not_covered. Method: see the Proof page.",
+   "answer": "In November 2026, Punjab–Haryana recorded 1,341 MODIS-equivalent fire-days, which is 0.3× typical and at the 10th percentile compared with the baseline period of 2003–2022. The typical fire-days value is 4,130, and the 90% range is 1,271 to 1,413. This ranks 22nd among years for this month. Part of the drop may be fires burning after the satellite pass that are no longer detected. The agentic check verdict is Detection issue likely, with main evidence from detection times where aqua to viirs vs baseline is 2.804 and night share vs baseline is 8.374 (mean hour shift h is 0.04). Method: see the Proof page.",
    "caveat": "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-13T11:50:48.539Z",
+   "generated": "2026-11-29T13:46:57.093Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
       "month": 11,
-      "year": 2026,
       "mode": "longterm",
+      "year": 2026,
       "region": "punjab"
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–12 only, compared with the same days of baseline years\",\"fire_days\":777,\"range_90\":[732,828],\"typical_fire_days\":3002,\"baselin…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":1341,\"range_90\":[1271,1413],\"typical_fire_days\":413…",
      "result": {
       "region": "Punjab–Haryana",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–12 only, compared with the same days of baseline years",
-      "fire_days": 777,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 1341,
       "range_90": [
-       732,
-       828
+       1271,
+       1413
       ],
-      "typical_fire_days": 3002,
+      "typical_fire_days": 4130,
       "baseline": "2003–2022",
       "ratio_to_typical": 0.3,
-      "percentile": "0th–10th percentile",
+      "percentile": "10th percentile",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 21,
+      "rank_among_years_for_this_month": 22,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 4267,
-       "viirs": 3020
+       "modis": 5898,
+       "viirs": 5171
       },
       "flags": [
        "mtd",
@@ -225,55 +154,13 @@
      }
     },
     {
-     "tool": "get_month",
-     "args": {
-      "year": 2026,
-      "month": 10,
-      "region": "punjab",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":392,\"range_90\":[371,417],\"typical_fire_days\":4904,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.1,\"percentile\":\"below e…",
-     "result": {
-      "region": "Punjab–Haryana",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 392,
-      "range_90": [
-       371,
-       417
-      ],
-      "typical_fire_days": 4904,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.1,
-      "percentile": "below every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 980,
-       "viirs": 1459
-      },
-      "flags": [
-       "provisional",
-       "overpass_timing"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
      "tool": "get_agent_check",
      "args": {
-      "year": 2026,
       "region": "punjab",
-      "month": 11
+      "month": 11,
+      "year": 2026
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":3.061,\"night…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":2.804,\"night…",
      "result": {
       "region": "Punjab–Haryana",
       "checks": [
@@ -284,9 +171,9 @@
         "rule": "R3: detection times shifted",
         "detection_times": {
          "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 3.061,
-         "night_share_vs_baseline": 5.378,
-         "mean_hour_shift_h": 0.14,
+         "aqua_to_viirs_vs_baseline": 2.804,
+         "night_share_vs_baseline": 8.374,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -305,7 +192,7 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-11-13T11:49Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -313,82 +200,44 @@
     }
    ]
   },
-  "madagascar|responder": {
-   "answer": "October 2026 recorded 5,612 MODIS-equivalent fire-days compared with a typical 7,760 fire-days (0.7× typical), while November 2026 month-to-date recorded 2,193 fire-days compared with a typical 2,656 fire-days (0.8× typical). The agentic check verdict is Not checkable yet because MCD64A1 burned area is not yet published.",
+  "sudan|responder": {
+   "answer": "November 2026 recorded 5,424 fire-days, which is below the typical value of 7,067 fire-days (0.8× typical). The agentic check verdict is Not checkable yet, because MCD64A1 is not yet published (not_yet_published) and Meteosat check ready — waiting for data access (LSA SAF login) is pending_access (detection_times aqua_to_viirs_vs_baseline ratio is 0.848).",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-13T11:50:54.259Z",
+   "generated": "2026-11-29T13:47:00.426Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
+      "month": 11,
       "mode": "longterm",
-      "region": "madagascar",
       "year": 2026,
-      "month": 10
+      "region": "sudan"
      },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":5612,\"range_90\":[5464,5739],\"typical_fire_days\":7760,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.7,\"percentile\":\"5th perc…",
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":5424,\"range_90\":[5274,5580],\"typical_fire_days\":7067,\"baseli…",
      "result": {
-      "region": "Madagascar",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 5612,
-      "range_90": [
-       5464,
-       5739
-      ],
-      "typical_fire_days": 7760,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.7,
-      "percentile": "5th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 23,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 8864,
-       "viirs": 46581
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
-      "region": "madagascar"
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–12 only, compared with the same days of baseline years\",\"fire_days\":2193,\"range_90\":[2072,2304],\"typical_fire_days\":2656,\"baseline…",
-     "result": {
-      "region": "Madagascar",
+      "region": "Sudan",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–12 only, compared with the same days of baseline years",
-      "fire_days": 2193,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 5424,
       "range_90": [
-       2072,
-       2304
+       5274,
+       5580
       ],
-      "typical_fire_days": 2656,
+      "typical_fire_days": 7067,
       "baseline": "2003–2022",
       "ratio_to_typical": 0.8,
-      "percentile": "14th–29th percentile",
+      "percentile": "below every year in the 2003–2022 baseline",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 16,
+      "rank_among_years_for_this_month": 26,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 3571,
-       "viirs": 18870
+       "modis": 7030,
+       "viirs": 36763
       },
       "flags": [
        "mtd",
@@ -398,60 +247,30 @@
        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
        "This month is not over yet, so it is compared with the same days in past years.",
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ],
-      "last_complete_month": {
-       "region": "Madagascar",
-       "month": "October 2026",
-       "unit": "MODIS-equivalent fire-days",
-       "month_to_date": false,
-       "fire_days": 5612,
-       "range_90": [
-        5464,
-        5739
-       ],
-       "typical_fire_days": 7760,
-       "baseline": "2003–2022",
-       "ratio_to_typical": 0.7,
-       "percentile": "5th percentile",
-       "return_period_years": null,
-       "beyond_baseline_record": false,
-       "rank_among_years_for_this_month": 23,
-       "too_little_fire_to_judge": false,
-       "raw_hotspots": {
-        "modis": 8864,
-        "viirs": 46581
-       },
-       "flags": [
-        "provisional"
-       ],
-       "caveats": [
-        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-       ]
-      }
+      ]
      }
     },
     {
      "tool": "get_agent_check",
      "args": {
-      "year": 2026,
-      "month": 10,
-      "region": "madagascar"
+      "month": 11,
+      "region": "sudan",
+      "year": 2026
      },
-     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_vii…",
+     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_viirs_vs…",
      "result": {
-      "region": "Madagascar",
+      "region": "Sudan",
       "checks": [
        {
-        "month": "2026-10",
+        "month": "2026-11",
         "flag": "far below normal",
         "verdict": "Not checkable yet",
         "rule": "R5: no burned-area answer yet and no detection-issue evidence",
         "detection_times": {
          "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.034,
-         "night_share_vs_baseline": 1.304,
-         "mean_hour_shift_h": 0.13,
+         "aqua_to_viirs_vs_baseline": 0.848,
+         "night_share_vs_baseline": 1.107,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -470,7 +289,7 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-11-13T11:49Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -478,82 +297,44 @@
     }
    ]
   },
-  "madagascar|scientist": {
-   "answer": "In October 2026, Madagascar recorded 5,612 MODIS-equivalent fire-days, which is 0.7× typical with a typical value of 7,760 fire-days and a 90% range of [5,464, 5,739], ranking at the 5th percentile. In November 2026 (days 1–12 only), it recorded 2,193 MODIS-equivalent fire-days compared with a typical value of 2,656 fire-days, ranking at the 14th–29th percentile with a ratio of 0.8× typical and a 90% range of [2,072, 2,304]. These are MODIS-equivalent fire-days with a baseline of 2003–2022. The agentic check verdict for 2026-10 is Not checkable yet, with MCD64A1 burned area published about 1–2 months after the month ends and Meteosat check pending access. Method: see the Proof page.",
+  "sudan|scientist": {
+   "answer": "In November 2026, Sudan recorded 5,424 MODIS-equivalent fire-days with a 90% range of 5,274 to 5,580, compared to a typical value of 7,067 fire-days. Fire activity was 0.8× typical, placing November 2026 below every year in the 2003–2022 baseline period. The record carries provisional and month-to-date flags. The agentic check verdict is Not checkable yet because MCD64A1 burned area data is not yet published and Meteosat geostationary data access is pending. Method: see the Proof page.",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-13T11:51:00.346Z",
+   "model": "gemini-3.6-flash",
+   "generated": "2026-11-29T13:47:37.986Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "month": 10,
-      "region": "madagascar",
-      "year": 2026,
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":5612,\"range_90\":[5464,5739],\"typical_fire_days\":7760,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.7,\"percentile\":\"5th perc…",
-     "result": {
-      "region": "Madagascar",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 5612,
-      "range_90": [
-       5464,
-       5739
-      ],
-      "typical_fire_days": 7760,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.7,
-      "percentile": "5th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 23,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 8864,
-       "viirs": 46581
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
+      "region": "sudan",
       "mode": "longterm",
-      "region": "madagascar"
+      "year": 2026,
+      "month": 11
      },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–12 only, compared with the same days of baseline years\",\"fire_days\":2193,\"range_90\":[2072,2304],\"typical_fire_days\":2656,\"baseline…",
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":5424,\"range_90\":[5274,5580],\"typical_fire_days\":7067,\"baseli…",
      "result": {
-      "region": "Madagascar",
+      "region": "Sudan",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–12 only, compared with the same days of baseline years",
-      "fire_days": 2193,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 5424,
       "range_90": [
-       2072,
-       2304
+       5274,
+       5580
       ],
-      "typical_fire_days": 2656,
+      "typical_fire_days": 7067,
       "baseline": "2003–2022",
       "ratio_to_typical": 0.8,
-      "percentile": "14th–29th percentile",
+      "percentile": "below every year in the 2003–2022 baseline",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 16,
+      "rank_among_years_for_this_month": 26,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 3571,
-       "viirs": 18870
+       "modis": 7030,
+       "viirs": 36763
       },
       "flags": [
        "mtd",
@@ -563,362 +344,30 @@
        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
        "This month is not over yet, so it is compared with the same days in past years.",
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ],
-      "last_complete_month": {
-       "region": "Madagascar",
-       "month": "October 2026",
-       "unit": "MODIS-equivalent fire-days",
-       "month_to_date": false,
-       "fire_days": 5612,
-       "range_90": [
-        5464,
-        5739
-       ],
-       "typical_fire_days": 7760,
-       "baseline": "2003–2022",
-       "ratio_to_typical": 0.7,
-       "percentile": "5th percentile",
-       "return_period_years": null,
-       "beyond_baseline_record": false,
-       "rank_among_years_for_this_month": 23,
-       "too_little_fire_to_judge": false,
-       "raw_hotspots": {
-        "modis": 8864,
-        "viirs": 46581
-       },
-       "flags": [
-        "provisional"
-       ],
-       "caveats": [
-        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-       ]
-      }
+      ]
      }
     },
     {
      "tool": "get_agent_check",
      "args": {
-      "mode": "longterm",
-      "month": 10,
-      "region": "madagascar",
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_vii…",
-     "result": {
-      "region": "Madagascar",
-      "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.034,
-         "night_share_vs_baseline": 1.304,
-         "mean_hour_shift_h": 0.13,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-13T11:49Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    }
-   ]
-  },
-  "ne_india|responder": {
-   "answer": "October 2026 recorded 74 MODIS-equivalent fire-days compared with the typical 33, while November 2026 recorded 28 MODIS-equivalent fire-days compared with the typical 15. October 2026 ranked 1st and was above every year in the baseline.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-12T09:02:22.531Z",
-   "status": "Alert",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "month": 10,
-      "mode": "longterm",
-      "region": "ne_india",
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":74,\"range_90\":[64,86],\"typical_fire_days\":33,\"baseline\":\"2003–2022\",\"ratio_to_typical\":2.3,\"percentile\":\"above every…",
-     "result": {
-      "region": "Northeast India",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 74,
-      "range_90": [
-       64,
-       86
-      ],
-      "typical_fire_days": 33,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 2.3,
-      "percentile": "above every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": true,
-      "rank_among_years_for_this_month": 1,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 85,
-       "viirs": 596
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "region": "ne_india",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–8 only, compared with the same days of baseline years\",\"fire_days\":28,\"range_90\":[23,33],\"typical_fire_days\":15,\"baseline\":\"2…",
-     "result": {
-      "region": "Northeast India",
-      "month": "November 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–8 only, compared with the same days of baseline years",
-      "fire_days": 28,
-      "range_90": [
-       23,
-       33
-      ],
-      "typical_fire_days": 15,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 1.9,
-      "percentile": "76th–90th percentile",
-      "return_period_years": 6,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 3,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 12,
-       "viirs": 183
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ],
-      "last_complete_month": {
-       "region": "Northeast India",
-       "month": "October 2026",
-       "unit": "MODIS-equivalent fire-days",
-       "month_to_date": false,
-       "fire_days": 74,
-       "range_90": [
-        64,
-        86
-       ],
-       "typical_fire_days": 33,
-       "baseline": "2003–2022",
-       "ratio_to_typical": 2.3,
-       "percentile": "above every year in the 2003–2022 baseline",
-       "return_period_years": null,
-       "beyond_baseline_record": true,
-       "rank_among_years_for_this_month": 1,
-       "too_little_fire_to_judge": false,
-       "raw_hotspots": {
-        "modis": 85,
-        "viirs": 596
-       },
-       "flags": [
-        "provisional"
-       ],
-       "caveats": [
-        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-       ]
-      }
-     }
-    },
-    {
-     "tool": "get_quality",
-     "args": {
-      "region": "ne_india",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"calibration_window\":\"July 2012 – December 2019\",\"method\":\"monthly exchange rates shrunk toward the region-wide rate 0.3831\",\"low_activity_region\":false,\"out_of_sample_annual_error_pct\":5.6,\"out_of_sample_bias…",
-     "result": {
-      "region": "Northeast India",
-      "calibration_window": "July 2012 – December 2019",
-      "method": "monthly exchange rates shrunk toward the region-wide rate 0.3831",
-      "low_activity_region": false,
-      "out_of_sample_annual_error_pct": 5.6,
-      "out_of_sample_bias_pct": -2.2,
-      "validation_v1_pass": true,
-      "step_at_2012_raw_pct": 112.8,
-      "step_at_2012_harmonized_pct": -17.9,
-      "step_at_2012_modis_only_pct": -16.9,
-      "validation_v3_pass": true,
-      "uncertain_months_in_record": 98,
-      "provisional_months": [
-       "August 2026",
-       "September 2026",
-       "October 2026",
-       "November 2026"
-      ],
-      "static_source_detections_removed": 43969,
-      "data_through": "2026-11-08",
-      "famous_seasons": {
-       "season_definition": "July–June",
-       "seasons_ranked": 23,
-       "top3_seasons": [
-        "2008–09",
-        "2005–06",
-        "2009–10"
-       ]
-      },
-      "flags": [],
-      "caveats": [
-       "Months before July 2002 come from one satellite only (Terra), so they are less certain and are not ranked.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    }
-   ]
-  },
-  "ne_india|scientist": {
-   "answer": "In Northeast India, October 2026 recorded 74 MODIS-equivalent fire-days, which is 2.3× typical (typical 33, 90% range 64 to 86, percentile above every year in the 2003–2022 baseline, rank 1, beyond baseline record). November 2026 (days 1–12) recorded 31 MODIS-equivalent fire-days, which is 1.3× typical (typical 23, 90% range 26 to 37, 48th–76th percentile, rank 9). All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale, using baseline 2003–2022. The agentic check verdict is Not checkable yet, because burned area is not available yet (MCD64A1 is published about 1–2 months after the month ends) and geostationary data is not covered. Method: see the Proof page.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-13T11:51:46.169Z",
-   "status": "Alert",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "month": 10,
-      "year": 2026,
-      "region": "ne_india",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":74,\"range_90\":[64,86],\"typical_fire_days\":33,\"baseline\":\"2003–2022\",\"ratio_to_typical\":2.3,\"percentile\":\"above every…",
-     "result": {
-      "region": "Northeast India",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 74,
-      "range_90": [
-       64,
-       86
-      ],
-      "typical_fire_days": 33,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 2.3,
-      "percentile": "above every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": true,
-      "rank_among_years_for_this_month": 1,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 85,
-       "viirs": 596
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
       "year": 2026,
       "month": 11,
-      "region": "ne_india"
+      "region": "sudan"
      },
-     "result_summary": "{\"region\":\"Northeast India\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–12 only, compared with the same days of baseline years\",\"fire_days\":31,\"range_90\":[26,37],\"typical_fire_days\":23,\"baseline\":\"…",
+     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_viirs_vs…",
      "result": {
-      "region": "Northeast India",
-      "month": "November 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–12 only, compared with the same days of baseline years",
-      "fire_days": 31,
-      "range_90": [
-       26,
-       37
-      ],
-      "typical_fire_days": 23,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 1.3,
-      "percentile": "48th–76th percentile",
-      "return_period_years": 3,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 9,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 13,
-       "viirs": 198
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "year": 2026,
-      "region": "ne_india",
-      "month": 10
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far above normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_t…",
-     "result": {
-      "region": "Northeast India",
+      "region": "Sudan",
       "checks": [
        {
-        "month": "2026-10",
-        "flag": "far above normal",
+        "month": "2026-11",
+        "flag": "far below normal",
         "verdict": "Not checkable yet",
         "rule": "R5: no burned-area answer yet and no detection-issue evidence",
         "detection_times": {
          "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.854,
-         "night_share_vs_baseline": 1.561,
-         "mean_hour_shift_h": 0.14,
+         "aqua_to_viirs_vs_baseline": 0.848,
+         "night_share_vs_baseline": 1.107,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -929,60 +378,15 @@
          "note": "MCD64A1 is published about 1–2 months after the month ends"
         },
         "geostationary": {
-         "signal": "not_covered",
+         "signal": "pending_access",
          "share_outside_polar_hours": null,
-         "note": "no geostationary check for this region yet (Himawari for Australia, INSAT for India: future work)"
+         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
         },
         "sources": [
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-11-13T11:49Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "year": 2026,
-      "region": "ne_india",
-      "month": 10
-     },
-     "result_summary": "{\"region\":\"Northeast India\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far above normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_t…",
-     "result": {
-      "region": "Northeast India",
-      "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far above normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.854,
-         "night_share_vs_baseline": 1.561,
-         "mean_hour_shift_h": 0.14,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "not_covered",
-         "share_outside_polar_hours": null,
-         "note": "no geostationary check for this region yet (Himawari for Australia, INSAT for India: future work)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-13T11:49Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -991,43 +395,43 @@
    ]
   },
   "mato_grosso|responder": {
-   "answer": "November 2026 has 262 fire-days so far, which is 0.4× typical (typical is 643 fire-days). October 2026 had 729 fire-days, which is 0.2× typical (typical is 3,846 fire-days). The agentic check verdict for October 2026 is Not checkable yet because MCD64A1 burned area is not available yet.",
+   "answer": "November 2026 recorded 349 MODIS-equivalent fire-days compared to a typical 1,244 fire-days, which is 0.3× typical and below every year in the 2003–2022 baseline. The agentic check verdict is Detection issue likely, based on the signal that geostationary sees fires outside polar overpass hours (share outside polar hours 0.547).",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-14T15:20:13.830Z",
+   "generated": "2026-11-29T13:47:40.790Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "region": "mato_grosso",
       "mode": "longterm",
+      "region": "mato_grosso",
       "month": 11,
       "year": 2026
      },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–13 only, compared with the same days of baseline years\",\"fire_days\":262,\"range_90\":[238,289],\"typical_fire_days\":643,\"bas…",
+     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":349,\"range_90\":[316,384],\"typical_fire_days\":1…",
      "result": {
       "region": "Mato Grosso, Brazil",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–13 only, compared with the same days of baseline years",
-      "fire_days": 262,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 349,
       "range_90": [
-       238,
-       289
+       316,
+       384
       ],
-      "typical_fire_days": 643,
+      "typical_fire_days": 1244,
       "baseline": "2003–2022",
-      "ratio_to_typical": 0.4,
-      "percentile": "5th–10th percentile",
+      "ratio_to_typical": 0.3,
+      "percentile": "below every year in the 2003–2022 baseline",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 19,
+      "rank_among_years_for_this_month": 25,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 471,
-       "viirs": 1345
+       "modis": 637,
+       "viirs": 1750
       },
       "flags": [
        "mtd",
@@ -1038,122 +442,6 @@
        "This month is not over yet, so it is compared with the same days in past years.",
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
       ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "year": 2026,
-      "mode": "longterm",
-      "region": "mato_grosso",
-      "month": 10
-     },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":729,\"range_90\":[689,767],\"typical_fire_days\":3846,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.2,\"percentile\":\"be…",
-     "result": {
-      "region": "Mato Grosso, Brazil",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 729,
-      "range_90": [
-       689,
-       767
-      ],
-      "typical_fire_days": 3846,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.2,
-      "percentile": "below every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 1321,
-       "viirs": 5121
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "mode": "longterm",
-      "region": "mato_grosso"
-     },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aq…",
-     "result": {
-      "region": "Mato Grosso, Brazil",
-      "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.188,
-         "night_share_vs_baseline": 1.047,
-         "mean_hour_shift_h": 0.19,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "fires_match_overpass",
-         "share_outside_polar_hours": 0.373,
-         "note": null
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)",
-         "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
-        ],
-        "checked_at": "2026-11-14T11:45Z"
-       },
-       {
-        "month": "2026-11",
-        "flag": "far below normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: geostationary sees fires outside polar overpass hours",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.369,
-         "night_share_vs_baseline": 1.174,
-         "mean_hour_shift_h": 0.05,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "fires_outside_overpass_hours",
-         "share_outside_polar_hours": 0.578,
-         "note": null
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)",
-         "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
-        ],
-        "checked_at": "2026-11-14T11:45Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
      }
     },
     {
@@ -1183,7 +471,7 @@
        "November 2026"
       ],
       "static_source_detections_removed": 212915,
-      "data_through": "2026-11-13",
+      "data_through": "2026-11-28",
       "famous_seasons": {
        "season_definition": "July–June",
        "seasons_ranked": 23,
@@ -1199,140 +487,18 @@
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
       ]
      }
-    }
-   ]
-  },
-  "mato_grosso|scientist": {
-   "answer": "In Mato Grosso, Brazil, November 2026 had 262 MODIS-equivalent fire-days for days 1–13, compared with a typical value of 643 fire-days (ratio 0.4, 90% range [238, 289], 5th–10th percentile, baseline 2003–2022). October 2026 had 729 MODIS-equivalent fire-days compared with a typical value of 3,846 fire-days (ratio 0.2, 90% range [689, 767], percentile below every year in the 2003–2022 baseline). For November 2026, the agentic check verdict is Detection issue likely because geostationary sees fires outside polar overpass hours (burned area MCD64A1 is not yet published). Method: see the Proof page.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-14T15:20:17.560Z",
-   "status": "Unusually low",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "year": 2026,
-      "month": 11,
-      "region": "mato_grosso",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–13 only, compared with the same days of baseline years\",\"fire_days\":262,\"range_90\":[238,289],\"typical_fire_days\":643,\"bas…",
-     "result": {
-      "region": "Mato Grosso, Brazil",
-      "month": "November 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–13 only, compared with the same days of baseline years",
-      "fire_days": 262,
-      "range_90": [
-       238,
-       289
-      ],
-      "typical_fire_days": 643,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.4,
-      "percentile": "5th–10th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 19,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 471,
-       "viirs": 1345
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
-      "month": 10,
-      "region": "mato_grosso",
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":729,\"range_90\":[689,767],\"typical_fire_days\":3846,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.2,\"percentile\":\"be…",
-     "result": {
-      "region": "Mato Grosso, Brazil",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 729,
-      "range_90": [
-       689,
-       767
-      ],
-      "typical_fire_days": 3846,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.2,
-      "percentile": "below every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 1321,
-       "viirs": 5121
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
     },
     {
      "tool": "get_agent_check",
      "args": {
-      "region": "mato_grosso",
-      "mode": "longterm"
+      "year": 2026,
+      "month": 11,
+      "region": "mato_grosso"
      },
-     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aq…",
+     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: geostationary sees fires outside polar overpass hours\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"a…",
      "result": {
       "region": "Mato Grosso, Brazil",
       "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.188,
-         "night_share_vs_baseline": 1.047,
-         "mean_hour_shift_h": 0.19,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "fires_match_overpass",
-         "share_outside_polar_hours": 0.373,
-         "note": null
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)",
-         "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
-        ],
-        "checked_at": "2026-11-14T11:45Z"
-       },
        {
         "month": "2026-11",
         "flag": "far below normal",
@@ -1340,9 +506,9 @@
         "rule": "R3: geostationary sees fires outside polar overpass hours",
         "detection_times": {
          "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 1.369,
-         "night_share_vs_baseline": 1.174,
-         "mean_hour_shift_h": 0.05,
+         "aqua_to_viirs_vs_baseline": 1.368,
+         "night_share_vs_baseline": 1.144,
+         "mean_hour_shift_h": 0.01,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -1354,7 +520,7 @@
         },
         "geostationary": {
          "signal": "fires_outside_overpass_hours",
-         "share_outside_polar_hours": 0.578,
+         "share_outside_polar_hours": 0.547,
          "note": null
         },
         "sources": [
@@ -1362,7 +528,7 @@
          "NASA MCD64A1 burned area (LP DAAC)",
          "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
         ],
-        "checked_at": "2026-11-14T11:45Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -1370,44 +536,44 @@
     }
    ]
   },
-  "sudan|responder": {
-   "answer": "November 2026 recorded 4,736 fire-days compared with the typical 5,247 fire-days, while October 2026 reached 3,983 fire-days compared with the typical 2,538 fire-days. For October 2026, the verdict is Detection issue likely based on detection times shifted.",
+  "mato_grosso|scientist": {
+   "answer": "In November 2026, Mato Grosso recorded 349 MODIS-equivalent fire-days, which is 0.3× typical and below every year in the 2003–2022 baseline (typical 1,244, 90% range 316 to 384, rank 25). The agentic check verdict is \"Detection issue likely\", with the main evidence being that geostationary data sees fires outside polar overpass hours (share outside polar hours 0.547), while detection times show no timing shift (aqua_to_viirs_vs_baseline 1.368, mean hour shift h 0.01, night share vs baseline 1.144) and MCD64A1 burned area is not yet published. Method: see the Proof page.",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-23T15:27:27.318Z",
-   "status": "Alert",
+   "generated": "2026-11-29T13:48:29.962Z",
+   "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "year": 2026,
       "month": 11,
-      "region": "sudan",
-      "mode": "longterm"
+      "year": 2026,
+      "mode": "longterm",
+      "region": "mato_grosso"
      },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–22 only, compared with the same days of baseline years\",\"fire_days\":4736,\"range_90\":[4603,4879],\"typical_fire_days\":5247,\"baseline\":\"20…",
+     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":349,\"range_90\":[316,384],\"typical_fire_days\":1…",
      "result": {
-      "region": "Sudan",
+      "region": "Mato Grosso, Brazil",
       "month": "November 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–22 only, compared with the same days of baseline years",
-      "fire_days": 4736,
+      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
+      "fire_days": 349,
       "range_90": [
-       4603,
-       4879
+       316,
+       384
       ],
-      "typical_fire_days": 5247,
+      "typical_fire_days": 1244,
       "baseline": "2003–2022",
-      "ratio_to_typical": 0.9,
-      "percentile": "5th percentile",
+      "ratio_to_typical": 0.3,
+      "percentile": "below every year in the 2003–2022 baseline",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 20,
+      "rank_among_years_for_this_month": 25,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 6330,
-       "viirs": 32624
+       "modis": 637,
+       "viirs": 1750
       },
       "flags": [
        "mtd",
@@ -1421,261 +587,26 @@
      }
     },
     {
-     "tool": "get_month",
-     "args": {
-      "region": "sudan",
-      "mode": "longterm",
-      "year": 2026,
-      "month": 10
-     },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":3983,\"range_90\":[3831,4104],\"typical_fire_days\":2538,\"baseline\":\"2003–2022\",\"ratio_to_typical\":1.6,\"percentile\":\"above every y…",
-     "result": {
-      "region": "Sudan",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 3983,
-      "range_90": [
-       3831,
-       4104
-      ],
-      "typical_fire_days": 2538,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 1.6,
-      "percentile": "above every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": true,
-      "rank_among_years_for_this_month": 1,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 4553,
-       "viirs": 31934
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
      "tool": "get_agent_check",
      "args": {
-      "region": "sudan",
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far above normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.807,\"night_share_vs…",
-     "result": {
-      "region": "Sudan",
-      "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far above normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: detection times shifted",
-        "detection_times": {
-         "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.807,
-         "night_share_vs_baseline": 1.287,
-         "mean_hour_shift_h": 0.22,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-23T15:26Z"
-       },
-       {
-        "month": "2026-11",
-        "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.876,
-         "night_share_vs_baseline": 1.118,
-         "mean_hour_shift_h": 0.04,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-23T15:26Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    }
-   ]
-  },
-  "sudan|scientist": {
-   "answer": "For November 2026 so far (days 1–22), Sudan recorded 4,736 MODIS-equivalent fire-days compared with the typical 5,247 fire-days (0.9× typical, 90% range 4,603 to 4,879, baseline 2003–2022). October 2026 recorded 3,983 MODIS-equivalent fire-days compared with the typical 2,538 fire-days (1.6× typical, 90% range 3,831 to 4,104, baseline 2003–2022), ranking 1st and sitting above every year in the 2003–2022 baseline. The agentic check verdict for November 2026 is \"Not checkable yet\" because MCD64A1 burned area is not available yet (published about 1–2 months after the month ends). Method: see the Proof page.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-11-23T15:29:27.592Z",
-   "status": "Alert",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "region": "sudan",
       "month": 11,
       "year": 2026,
-      "mode": "longterm"
+      "region": "mato_grosso"
      },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–22 only, compared with the same days of baseline years\",\"fire_days\":4736,\"range_90\":[4603,4879],\"typical_fire_days\":5247,\"baseline\":\"20…",
+     "result_summary": "{\"region\":\"Mato Grosso, Brazil\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: geostationary sees fires outside polar overpass hours\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"a…",
      "result": {
-      "region": "Sudan",
-      "month": "November 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–22 only, compared with the same days of baseline years",
-      "fire_days": 4736,
-      "range_90": [
-       4603,
-       4879
-      ],
-      "typical_fire_days": 5247,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.9,
-      "percentile": "5th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 20,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 6330,
-       "viirs": 32624
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "year": 2026,
-      "region": "sudan",
-      "month": 10,
-      "mode": "longterm"
-     },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"October 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":3983,\"range_90\":[3831,4104],\"typical_fire_days\":2538,\"baseline\":\"2003–2022\",\"ratio_to_typical\":1.6,\"percentile\":\"above every y…",
-     "result": {
-      "region": "Sudan",
-      "month": "October 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 3983,
-      "range_90": [
-       3831,
-       4104
-      ],
-      "typical_fire_days": 2538,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 1.6,
-      "percentile": "above every year in the 2003–2022 baseline",
-      "return_period_years": null,
-      "beyond_baseline_record": true,
-      "rank_among_years_for_this_month": 1,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 4553,
-       "viirs": 31934
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "mode": "longterm",
-      "region": "sudan"
-     },
-     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-10\",\"flag\":\"far above normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.807,\"night_share_vs…",
-     "result": {
-      "region": "Sudan",
+      "region": "Mato Grosso, Brazil",
       "checks": [
-       {
-        "month": "2026-10",
-        "flag": "far above normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: detection times shifted",
-        "detection_times": {
-         "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.807,
-         "night_share_vs_baseline": 1.287,
-         "mean_hour_shift_h": 0.22,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-11-23T15:26Z"
-       },
        {
         "month": "2026-11",
         "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+        "verdict": "Detection issue likely",
+        "rule": "R3: geostationary sees fires outside polar overpass hours",
         "detection_times": {
          "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.876,
-         "night_share_vs_baseline": 1.118,
-         "mean_hour_shift_h": 0.04,
+         "aqua_to_viirs_vs_baseline": 1.368,
+         "night_share_vs_baseline": 1.144,
+         "mean_hour_shift_h": 0.01,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -1686,15 +617,16 @@
          "note": "MCD64A1 is published about 1–2 months after the month ends"
         },
         "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+         "signal": "fires_outside_overpass_hours",
+         "share_outside_polar_hours": 0.547,
+         "note": null
         },
         "sources": [
          "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
+         "NASA MCD64A1 burned area (LP DAAC)",
+         "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
         ],
-        "checked_at": "2026-11-23T15:26Z"
+        "checked_at": "2026-11-29T13:46Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."

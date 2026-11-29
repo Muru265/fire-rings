@@ -1,6 +1,6 @@
 {
  "version": "v1",
- "data_end": "2026-11-27",
+ "data_end": "2026-11-28",
  "citation": "Murugun Sharma Roma Rishi (2026). Fire Rings Harmonized Hotspot Record v1.1. NASA Space Apps 2026, Port Louis. Derived from NASA FIRMS MODIS C6.1 and VIIRS 375 m active fire data. Licence CC BY 4.0.",
  "generated": "2026-11-13T12:25Z",
  "regions": [
@@ -21,8 +21,8 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 0.33,
-    "median": 4047.8,
+    "ratio": 0.32,
+    "median": 4130.1,
     "pct": [
      10,
      10
@@ -31,34 +31,32 @@
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 19,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 1324.9,
-    "lo": 1255.2,
-    "hi": 1400.3,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
+    "rank": 22,
+    "rank_of": 25,
+    "mtd": false,
+    "value": 1341.4,
+    "lo": 1271.1,
+    "hi": 1412.5,
+    "provisional": true
    },
    "latest_complete": {
     "y": 2026,
-    "m": 10,
-    "ratio": 0.08,
-    "median": 4903.7,
+    "m": 11,
+    "ratio": 0.32,
+    "median": 4130.1,
     "pct": [
-     0,
-     0
+     10,
+     10
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 25,
+    "rank": 22,
     "rank_of": 25,
-    "value": 392.3,
-    "lo": 370.5,
-    "hi": 416.9,
+    "value": 1341.4,
+    "lo": 1271.1,
+    "hi": 1412.5,
     "mtd": false,
     "provisional": true
    }
@@ -80,8 +78,8 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 0.93,
-    "median": 4919.2,
+    "ratio": 0.91,
+    "median": 5357.5,
     "pct": [
      33,
      43
@@ -90,34 +88,32 @@
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 13,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 4587.5,
-    "lo": 4350.7,
-    "hi": 4799.5,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
+    "rank": 15,
+    "rank_of": 25,
+    "mtd": false,
+    "value": 4872.1,
+    "lo": 4615.9,
+    "hi": 5104.2,
+    "provisional": true
    },
    "latest_complete": {
     "y": 2026,
-    "m": 10,
-    "ratio": 0.72,
-    "median": 7759.9,
+    "m": 11,
+    "ratio": 0.91,
+    "median": 5357.5,
     "pct": [
-     5,
-     5
+     33,
+     43
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 23,
+    "rank": 15,
     "rank_of": 25,
-    "value": 5612.0,
-    "lo": 5463.9,
-    "hi": 5739.1,
+    "value": 4872.1,
+    "lo": 4615.9,
+    "hi": 5104.2,
     "mtd": false,
     "provisional": true
    }
@@ -139,47 +135,42 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 1.06,
-    "median": 293.7,
+    "ratio": 0.94,
+    "median": 332.9,
     "pct": [
      43,
-     57
-    ],
-    "return_period": 2.0,
-    "rp_range": [
-     1.8,
-     2.3
-    ],
-    "beyond_record": false,
-    "guard": false,
-    "rank": 10,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 312.7,
-    "lo": 281.9,
-    "hi": 348.1,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
-   },
-   "latest_complete": {
-    "y": 2026,
-    "m": 10,
-    "ratio": 0.57,
-    "median": 502.0,
-    "pct": [
-     10,
-     14
+     52
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 23,
+    "rank": 13,
     "rank_of": 25,
-    "value": 283.9,
-    "lo": 256.0,
-    "hi": 312.5,
+    "mtd": false,
+    "value": 312.7,
+    "lo": 281.9,
+    "hi": 348.1,
+    "provisional": true
+   },
+   "latest_complete": {
+    "y": 2026,
+    "m": 11,
+    "ratio": 0.94,
+    "median": 332.9,
+    "pct": [
+     43,
+     52
+    ],
+    "return_period": null,
+    "rp_range": null,
+    "beyond_record": false,
+    "guard": false,
+    "rank": 13,
+    "rank_of": 25,
+    "value": 312.7,
+    "lo": 281.9,
+    "hi": 348.1,
     "mtd": false,
     "provisional": true
    }
@@ -201,44 +192,42 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 0.62,
+    "ratio": 0.68,
     "median": 2.7,
     "pct": [
-     5,
-     57
+     14,
+     52
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
     "guard": true,
-    "rank": 16,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 1.7,
-    "lo": 0.8,
-    "hi": 2.8,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
+    "rank": 18,
+    "rank_of": 25,
+    "mtd": false,
+    "value": 1.8,
+    "lo": 1.0,
+    "hi": 3.1,
+    "provisional": true
    },
    "latest_complete": {
     "y": 2026,
-    "m": 10,
-    "ratio": 0.59,
-    "median": 6.7,
+    "m": 11,
+    "ratio": 0.68,
+    "median": 2.7,
     "pct": [
-     10,
-     43
+     14,
+     52
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
-    "guard": false,
+    "guard": true,
     "rank": 18,
     "rank_of": 25,
-    "value": 4.0,
-    "lo": 2.3,
-    "hi": 5.8,
+    "value": 1.8,
+    "lo": 1.0,
+    "hi": 3.1,
     "mtd": false,
     "provisional": true
    }
@@ -260,50 +249,48 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 1.14,
-    "median": 2338.4,
+    "ratio": 1.1,
+    "median": 2466.7,
     "pct": [
-     57,
-     67
-    ],
-    "return_period": 2.6,
-    "rp_range": [
-     2.3,
-     3.0
-    ],
-    "beyond_record": false,
-    "guard": false,
-    "rank": 9,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 2666.1,
-    "lo": 2499.5,
-    "hi": 2855.0,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
-   },
-   "latest_complete": {
-    "y": 2026,
-    "m": 10,
-    "ratio": 1.17,
-    "median": 3456.9,
-    "pct": [
-     52,
-     52
+     48,
+     57
     ],
     "return_period": 2.1,
     "rp_range": [
-     2.1,
-     2.1
+     1.9,
+     2.3
     ],
     "beyond_record": false,
     "guard": false,
-    "rank": 14,
+    "rank": 13,
     "rank_of": 25,
-    "value": 4061.3,
-    "lo": 3868.6,
-    "hi": 4218.4,
+    "mtd": false,
+    "value": 2708.4,
+    "lo": 2540.9,
+    "hi": 2905.4,
+    "provisional": true
+   },
+   "latest_complete": {
+    "y": 2026,
+    "m": 11,
+    "ratio": 1.1,
+    "median": 2466.7,
+    "pct": [
+     48,
+     57
+    ],
+    "return_period": 2.1,
+    "rp_range": [
+     1.9,
+     2.3
+    ],
+    "beyond_record": false,
+    "guard": false,
+    "rank": 13,
+    "rank_of": 25,
+    "value": 2708.4,
+    "lo": 2540.9,
+    "hi": 2905.4,
     "mtd": false,
     "provisional": true
    }
@@ -325,47 +312,48 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 1.03,
-    "median": 59.7,
+    "ratio": 1.0,
+    "median": 68.5,
     "pct": [
-     33,
+     24,
      57
     ],
-    "return_period": 1.8,
+    "return_period": 1.7,
     "rp_range": [
-     1.5,
+     1.3,
      2.3
     ],
     "beyond_record": false,
     "guard": false,
-    "rank": 10,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 61.5,
-    "lo": 53.5,
-    "hi": 70.3,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
+    "rank": 13,
+    "rank_of": 25,
+    "mtd": false,
+    "value": 68.6,
+    "lo": 60.0,
+    "hi": 79.5,
+    "provisional": true
    },
    "latest_complete": {
     "y": 2026,
-    "m": 10,
-    "ratio": 2.28,
-    "median": 32.6,
+    "m": 11,
+    "ratio": 1.0,
+    "median": 68.5,
     "pct": [
-     95,
-     95
+     24,
+     57
     ],
-    "return_period": null,
-    "rp_range": null,
-    "beyond_record": true,
+    "return_period": 1.7,
+    "rp_range": [
+     1.3,
+     2.3
+    ],
+    "beyond_record": false,
     "guard": false,
-    "rank": 1,
+    "rank": 13,
     "rank_of": 25,
-    "value": 74.3,
-    "lo": 63.6,
-    "hi": 85.8,
+    "value": 68.6,
+    "lo": 60.0,
+    "hi": 79.5,
     "mtd": false,
     "provisional": true
    }
@@ -387,34 +375,8 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 1.19,
-    "median": 2645.2,
-    "pct": [
-     67,
-     71
-    ],
-    "return_period": 3.2,
-    "rp_range": [
-     3.0,
-     3.4
-    ],
-    "beyond_record": false,
-    "guard": false,
-    "rank": 7,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 3149.7,
-    "lo": 3024.5,
-    "hi": 3281.5,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
-   },
-   "latest_complete": {
-    "y": 2026,
-    "m": 10,
-    "ratio": 1.08,
-    "median": 6902.3,
+    "ratio": 1.2,
+    "median": 2692.8,
     "pct": [
      57,
      67
@@ -426,11 +388,35 @@
     ],
     "beyond_record": false,
     "guard": false,
-    "rank": 11,
+    "rank": 7,
     "rank_of": 25,
-    "value": 7427.4,
-    "lo": 7126.3,
-    "hi": 7669.9,
+    "mtd": false,
+    "value": 3227.3,
+    "lo": 3099.5,
+    "hi": 3362.1,
+    "provisional": true
+   },
+   "latest_complete": {
+    "y": 2026,
+    "m": 11,
+    "ratio": 1.2,
+    "median": 2692.8,
+    "pct": [
+     57,
+     67
+    ],
+    "return_period": 2.6,
+    "rp_range": [
+     2.3,
+     3.0
+    ],
+    "beyond_record": false,
+    "guard": false,
+    "rank": 7,
+    "rank_of": 25,
+    "value": 3227.3,
+    "lo": 3099.5,
+    "hi": 3362.1,
     "mtd": false,
     "provisional": true
    }
@@ -452,44 +438,42 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 0.83,
-    "median": 6370.8,
+    "ratio": 0.77,
+    "median": 7066.5,
     "pct": [
      0,
-     5
+     0
     ],
     "return_period": null,
     "rp_range": null,
     "beyond_record": false,
     "guard": false,
-    "rank": 20,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 5301.1,
-    "lo": 5155.4,
-    "hi": 5455.4,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
+    "rank": 26,
+    "rank_of": 25,
+    "mtd": false,
+    "value": 5424.0,
+    "lo": 5273.9,
+    "hi": 5580.0,
+    "provisional": true
    },
    "latest_complete": {
     "y": 2026,
-    "m": 10,
-    "ratio": 1.57,
-    "median": 2537.7,
+    "m": 11,
+    "ratio": 0.77,
+    "median": 7066.5,
     "pct": [
-     95,
-     95
+     0,
+     0
     ],
     "return_period": null,
     "rp_range": null,
-    "beyond_record": true,
+    "beyond_record": false,
     "guard": false,
-    "rank": 1,
+    "rank": 26,
     "rank_of": 25,
-    "value": 3982.6,
-    "lo": 3831.2,
-    "hi": 4103.7,
+    "value": 5424.0,
+    "lo": 5273.9,
+    "hi": 5580.0,
     "mtd": false,
     "provisional": true
    }
@@ -511,31 +495,8 @@
    "latest": {
     "y": 2026,
     "m": 11,
-    "ratio": 0.29,
-    "median": 1166.5,
-    "pct": [
-     0,
-     5
-    ],
-    "return_period": null,
-    "rp_range": null,
-    "beyond_record": false,
-    "guard": false,
-    "rank": 20,
-    "rank_of": 21,
-    "mtd": true,
-    "value": 340.4,
-    "lo": 311.7,
-    "hi": 373.3,
-    "provisional": true,
-    "days": 27,
-    "baseline_kind": "same days 1–27 of baseline years"
-   },
-   "latest_complete": {
-    "y": 2026,
-    "m": 10,
-    "ratio": 0.19,
-    "median": 3845.6,
+    "ratio": 0.28,
+    "median": 1243.5,
     "pct": [
      0,
      0
@@ -546,14 +507,35 @@
     "guard": false,
     "rank": 25,
     "rank_of": 25,
-    "value": 729.0,
-    "lo": 688.9,
-    "hi": 767.3,
+    "mtd": false,
+    "value": 348.6,
+    "lo": 315.8,
+    "hi": 383.9,
+    "provisional": true
+   },
+   "latest_complete": {
+    "y": 2026,
+    "m": 11,
+    "ratio": 0.28,
+    "median": 1243.5,
+    "pct": [
+     0,
+     0
+    ],
+    "return_period": null,
+    "rp_range": null,
+    "beyond_record": false,
+    "guard": false,
+    "rank": 25,
+    "rank_of": 25,
+    "value": 348.6,
+    "lo": 315.8,
+    "hi": 383.9,
     "mtd": false,
     "provisional": true
    }
   }
  ],
- "last_update": "2026-11-28T13:35Z",
+ "last_update": "2026-11-29T13:46Z",
  "update_cadence": "daily (current month, NRT); model monthly; Long-term record fixed"
 }

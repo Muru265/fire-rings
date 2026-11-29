@@ -1,7 +1,7 @@
 {
  "region": "punjab",
  "name": "Punjab–Haryana",
- "data_end": "2026-11-27",
+ "data_end": "2026-11-28",
  "baseline": [
   2003,
   2022
@@ -845,26 +845,7 @@
    ]
   }
  ],
- "current": {
-  "y": 2026,
-  "m": 11,
-  "days": 27,
-  "so_far": 1324.9,
-  "typical_so_far": 4047.4,
-  "typical_so_far_app": 4047.8,
-  "typical": 4130.1,
-  "p10": 1513.5,
-  "p90": 5447.8,
-  "projection": 1352.0,
-  "checkpoint": 25,
-  "range": [
-   1273.6,
-   1353.3
-  ],
-  "better": "projection",
-  "reason": null,
-  "provisional": true
- },
+ "current": null,
  "next_month": {
   "y": 2026,
   "m": 12,

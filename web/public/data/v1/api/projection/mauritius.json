@@ -1,7 +1,7 @@
 {
  "region": "mauritius",
  "name": "Mauritius (incl. Rodrigues)",
- "data_end": "2026-11-27",
+ "data_end": "2026-11-28",
  "baseline": [
   2003,
   2022
@@ -255,23 +255,7 @@
    "note": "too little fire (or too few years) to test a projection — use typical"
   }
  ],
- "current": {
-  "y": 2026,
-  "m": 11,
-  "days": 27,
-  "so_far": 1.7,
-  "typical_so_far": 2.7,
-  "typical_so_far_app": 2.7,
-  "typical": 2.7,
-  "p10": 1.0,
-  "p90": 5.1,
-  "projection": null,
-  "checkpoint": null,
-  "range": null,
-  "better": "typical",
-  "reason": "too little fire to project",
-  "provisional": true
- },
+ "current": null,
  "next_month": {
   "y": 2026,
   "m": 12,
