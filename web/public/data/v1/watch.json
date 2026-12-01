@@ -1,6 +1,6 @@
 {
  "version": "v1",
- "data_end": "2026-11-29",
+ "data_end": "2026-11-30",
  "rules": {
   "alert_pct": 95,
   "far_above_pct": 90,
@@ -176,9 +176,9 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 1358.9,
-     "lo": 1281.2,
-     "hi": 1439.0,
+     "value": 1371.7,
+     "lo": 1295.6,
+     "hi": 1458.6,
      "median": 4130.1,
      "ratio": 0.33,
      "pct": [
@@ -189,7 +189,6 @@
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional",
       "overpass_timing"
      ],
@@ -199,7 +198,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "overpass_timing",
     "provisional"
    ],
@@ -361,7 +359,7 @@
       "geostationary": "not_covered"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×2.784, night share ×8.54 vs same month 2013–2019; mean VIIRS hour +0.04 h → shift.",
+      "Detection times: Aqua÷VIIRS ×2.763, night share ×8.481 vs same month 2013–2019; mean VIIRS hour +0.04 h → shift.",
       "Burned area (MCD64A1): not yet published for this month."
      ],
      "trace": [
@@ -382,14 +380,14 @@
          "aqua_viirs",
          "night_share"
         ],
-        "viirs_day_celldays": 3467,
+        "viirs_day_celldays": 3493,
         "baseline_years": 7,
-        "aqua_viirs": 0.973,
+        "aqua_viirs": 0.966,
         "aqua_viirs_baseline": 0.349,
-        "aqua_viirs_rel": 2.784,
+        "aqua_viirs_rel": 2.763,
         "night_share": 0.078,
         "night_share_baseline": 0.009,
-        "night_share_rel": 8.54,
+        "night_share_rel": 8.481,
         "mean_hour": 13.28,
         "mean_hour_baseline": 13.24,
         "mean_hour_shift": 0.04,
@@ -398,7 +396,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-11-30T16:09Z"
+        "checked_at": "2026-12-01T23:08Z"
        }
       },
       {
@@ -453,7 +451,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-11-30T16:09Z"
+     "checked_at": "2026-12-01T23:08Z"
     }
    ]
   },
@@ -468,20 +466,19 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 5019.3,
-     "lo": 4749.0,
-     "hi": 5259.3,
+     "value": 5116.4,
+     "lo": 4841.0,
+     "hi": 5364.2,
      "median": 5357.5,
-     "ratio": 0.94,
+     "ratio": 0.95,
      "pct": [
-      33,
+      38,
       48
      ],
      "return_period": null,
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Normal",
@@ -490,7 +487,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services, land managers and conservation teams, researchers and journalists",
@@ -647,11 +643,11 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 313.5,
-     "lo": 282.7,
-     "hi": 349.0,
+     "value": 327.5,
+     "lo": 295.3,
+     "hi": 360.7,
      "median": 332.9,
-     "ratio": 0.94,
+     "ratio": 0.98,
      "pct": [
       43,
       52
@@ -660,7 +656,6 @@
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Normal",
@@ -669,7 +664,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services and land managers, researchers and journalists",
@@ -829,7 +823,6 @@
      "beyond_record": false,
      "guard": true,
      "flags": [
-      "mtd",
       "provisional",
       "uncertain"
      ],
@@ -840,7 +833,6 @@
    ],
    "flags": [
     "low_activity",
-    "mtd",
     "provisional",
     "uncertain"
    ],
@@ -976,11 +968,11 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 2746.7,
-     "lo": 2578.0,
-     "hi": 2951.5,
+     "value": 2791.9,
+     "lo": 2629.3,
+     "hi": 2986.6,
      "median": 2466.7,
-     "ratio": 1.11,
+     "ratio": 1.13,
      "pct": [
       57,
       57
@@ -989,7 +981,6 @@
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Normal",
@@ -998,7 +989,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services and land managers, researchers and journalists",
@@ -1151,20 +1141,19 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 78.6,
-     "lo": 68.2,
-     "hi": 89.3,
+     "value": 85.7,
+     "lo": 75.0,
+     "hi": 96.9,
      "median": 68.5,
-     "ratio": 1.15,
+     "ratio": 1.25,
      "pct": [
-      48,
-      62
+      57,
+      76
      ],
-     "return_period": 2.2,
+     "return_period": 3.0,
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Normal",
@@ -1173,7 +1162,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services, forest departments and land managers, researchers and journalists",
@@ -1334,20 +1322,19 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 3291.4,
-     "lo": 3163.0,
-     "hi": 3429.3,
+     "value": 3378.3,
+     "lo": 3246.8,
+     "hi": 3519.6,
      "median": 2692.8,
-     "ratio": 1.22,
+     "ratio": 1.25,
      "pct": [
-      62,
+      67,
       71
      ],
-     "return_period": 3.0,
+     "return_period": 3.2,
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Normal",
@@ -1356,7 +1343,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services, land managers and conservation teams, researchers and journalists",
@@ -1521,20 +1507,19 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 5547.7,
-     "lo": 5392.3,
-     "hi": 5712.8,
+     "value": 5646.8,
+     "lo": 5495.1,
+     "hi": 5814.5,
      "median": 7066.5,
-     "ratio": 0.79,
+     "ratio": 0.8,
      "pct": [
       0,
-      0
+      5
      ],
      "return_period": null,
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Unusually low",
@@ -1543,7 +1528,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "land managers, researchers and journalists",
@@ -1730,7 +1714,7 @@
       "geostationary": "pending_access"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×0.856, night share ×1.095 vs same month 2013–2019; mean VIIRS hour +0.05 h → no shift.",
+      "Detection times: Aqua÷VIIRS ×0.847, night share ×1.085 vs same month 2013–2019; mean VIIRS hour +0.05 h → no shift.",
       "Burned area (MCD64A1): not yet published for this month.",
       "Geostationary: Meteosat check ready — waiting for data access."
      ],
@@ -1749,14 +1733,14 @@
         "baseline": "same month 2013–2019",
         "signal": "no_timing_shift",
         "reasons": [],
-        "viirs_day_celldays": 11330,
+        "viirs_day_celldays": 11535,
         "baseline_years": 7,
-        "aqua_viirs": 0.281,
+        "aqua_viirs": 0.278,
         "aqua_viirs_baseline": 0.328,
-        "aqua_viirs_rel": 0.856,
-        "night_share": 0.198,
+        "aqua_viirs_rel": 0.847,
+        "night_share": 0.197,
         "night_share_baseline": 0.181,
-        "night_share_rel": 1.095,
+        "night_share_rel": 1.085,
         "mean_hour": 13.4,
         "mean_hour_baseline": 13.35,
         "mean_hour_shift": 0.05,
@@ -1765,7 +1749,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-11-30T16:09Z"
+        "checked_at": "2026-12-01T23:08Z"
        }
       },
       {
@@ -1822,7 +1806,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-11-30T16:09Z"
+     "checked_at": "2026-12-01T23:08Z"
     }
    ]
   },
@@ -1837,20 +1821,19 @@
      "m": 11,
      "month": "Nov 2026",
      "days": null,
-     "value": 351.8,
-     "lo": 318.8,
-     "hi": 387.1,
+     "value": 355.0,
+     "lo": 324.2,
+     "hi": 390.9,
      "median": 1243.5,
-     "ratio": 0.28,
+     "ratio": 0.29,
      "pct": [
       0,
-      0
+      5
      ],
      "return_period": null,
      "beyond_record": false,
      "guard": false,
      "flags": [
-      "mtd",
       "provisional"
      ],
      "status": "Unusually low",
@@ -1859,7 +1842,6 @@
     }
    ],
    "flags": [
-    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services, environmental agencies and land managers, researchers and journalists",
@@ -2021,7 +2003,7 @@
       "geostationary": "fires_outside_overpass_hours"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×1.354, night share ×1.139 vs same month 2013–2019; mean VIIRS hour +0.01 h → no shift.",
+      "Detection times: Aqua÷VIIRS ×1.343, night share ×1.129 vs same month 2013–2019; mean VIIRS hour +0.00 h → no shift.",
       "Burned area (MCD64A1): not yet published for this month.",
       "Geostationary: 54% of sampled fire pixels outside polar overpass hours."
      ],
@@ -2040,23 +2022,23 @@
         "baseline": "same month 2013–2019",
         "signal": "no_timing_shift",
         "reasons": [],
-        "viirs_day_celldays": 569,
+        "viirs_day_celldays": 576,
         "baseline_years": 7,
-        "aqua_viirs": 0.432,
+        "aqua_viirs": 0.429,
         "aqua_viirs_baseline": 0.319,
-        "aqua_viirs_rel": 1.354,
-        "night_share": 0.306,
+        "aqua_viirs_rel": 1.343,
+        "night_share": 0.304,
         "night_share_baseline": 0.269,
-        "night_share_rel": 1.139,
+        "night_share_rel": 1.129,
         "mean_hour": 13.67,
         "mean_hour_baseline": 13.66,
-        "mean_hour_shift": 0.01,
+        "mean_hour_shift": 0.0,
         "thresholds": {
          "aqua_viirs_x": 2.062,
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-11-30T16:09Z"
+        "checked_at": "2026-12-01T23:08Z"
        }
       },
       {
@@ -2124,7 +2106,7 @@
         "images": 192,
         "sampling": "first full-disk image of each hour on days 1, 5, 9, 13, 17, 21, 25, 29 of the month",
         "satellite": "GOES-19",
-        "checked_at": "2026-11-30T16:09Z"
+        "checked_at": "2026-12-01T23:08Z"
        }
       },
       {
@@ -2147,7 +2129,7 @@
       "NASA MCD64A1 burned area (LP DAAC)",
       "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
      ],
-     "checked_at": "2026-11-30T16:09Z"
+     "checked_at": "2026-12-01T23:08Z"
     }
    ]
   }
