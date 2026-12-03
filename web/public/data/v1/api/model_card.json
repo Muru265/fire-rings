@@ -4,11 +4,11 @@
  "scored_month_rule": "Scores the month after the last complete month of data — e.g. during November it scores November using data up to October (features_through).",
  "version": 2,
  "trained_at": "2026-11-13T12:37Z",
- "data_end": "2026-11-09",
+ "data_end": "2026-11",
  "next_month": [
-  "2026-11"
+  "2026-12"
  ],
- "features_through": "2026-10",
+ "features_through": "2026-11",
  "unit": "H3 res-6 cell (~36 km²) × month, all validated regions together (region is a feature)",
  "target": "the cell has ≥ 1 VIIRS fire-day (High detail record: S-NPP; NOAA-20 after S-NPP data ended) in month m+1",
  "training_years": [
@@ -585,5 +585,6 @@
  ],
  "licence": "CC BY 4.0 (outputs) · code MIT",
  "code": "pipeline/11_model.py, pipeline/lib/model_data.py",
- "train_end": "2025-12"
+ "train_end": "2025-12",
+ "last_run": "2026-12-03T02:32Z"
 }

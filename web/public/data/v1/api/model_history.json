@@ -16,6 +16,38 @@
     "capture10": 28.0
    },
    "decision": "published (first model)"
+  },
+  {
+   "date": "2026-12-03T02:32Z",
+   "data_end": "2026-11",
+   "trigger": "monthly retrain (GitHub Actions)",
+   "version": 2,
+   "holdout_months": [
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "champion": {
+    "pr_auc": 0.723,
+    "capture10": 26.0,
+    "roc_auc": 0.9036
+   },
+   "challenger": {
+    "pr_auc": 0.7226,
+    "capture10": 26.1,
+    "roc_auc": 0.9026,
+    "recipe": "hgb"
+   },
+   "climatology": {
+    "pr_auc": 0.5131,
+    "capture10": 23.8,
+    "roc_auc": 0.8045
+   },
+   "challenger_backtest": {
+    "pr_auc": 0.6867,
+    "capture10": 31.9
+   },
+   "decision": "kept current model (challenger did not beat both the current model and the usual season)"
   }
  ],
  "note": "Automatic monthly retraining (GitHub Actions, 2nd of each month): a challenger is published only if it beats BOTH the current model and the seasonal baseline on rolling-origin PR-AUC and top-10% capture."
