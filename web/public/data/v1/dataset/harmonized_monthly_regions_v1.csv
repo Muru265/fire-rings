@@ -1,4 +1,4 @@
-# Murugun Sharma Roma Rishi (2026). Fire Rings Harmonized Hotspot Record v1.1. NASA Space Apps 2026, Port Louis. Derived from NASA FIRMS MODIS C6.1 and VIIRS 375 m active fire data. Licence CC BY 4.0. Units: H = fire cell-days (MODIS-equivalent; H3 res-6 cell x solar day); V_native = High detail, native VIIRS 375 m fire cell-days (S-NPP-equivalent, 2012+, not converted). Regions: punjab, madagascar, se_australia, mauritius, nt_savanna, ne_india, tanzania, sudan, mato_grosso. Data through 2026-11-30. Dictionary: /data page. timing_check = agentic-check verdict for Fire Watch-flagged months (empty otherwise).
+# Murugun Sharma Roma Rishi (2026). Fire Rings Harmonized Hotspot Record v1.1. NASA Space Apps 2026, Port Louis. Derived from NASA FIRMS MODIS C6.1 and VIIRS 375 m active fire data. Licence CC BY 4.0. Units: H = fire cell-days (MODIS-equivalent; H3 res-6 cell x solar day); V_native = High detail, native VIIRS 375 m fire cell-days (S-NPP-equivalent, 2012+, not converted). Regions: punjab, madagascar, se_australia, mauritius, nt_savanna, ne_india, tanzania, sudan, mato_grosso. Data through 2026-12-02. Dictionary: /data page. timing_check = agentic-check verdict for Fire Watch-flagged months (empty otherwise).
 region,year,month,H,H_lo,H_hi,raw_modis_celldays,raw_viirs_celldays,hotspots_modis,hotspots_viirs,coverage_modis,coverage_viirs,source,flags,ratio_to_median,pct_lo,pct_hi,V_native,V_lo,V_hi,method,calib_version,timing_check
 punjab,2001,1,206.0,162.7,257.8,53.0,,59,,1.0,,T,terra_only,1.96,75,90,,,,monthly,v1,""
 punjab,2001,2,264.1,223.9,317.0,118.0,,133,,1.0,,T,terra_only,1.97,90,95,,,,monthly,v1,""
@@ -311,6 +311,7 @@ punjab,2026,8,22.2,13.8,34.1,3.0,18.6,3,19,1.0,0.9677,V,provisional|uncertain,1.
 punjab,2026,9,26.9,21.6,33.1,32.0,187.0,37,238,1.0,1.0,V,provisional,0.59,10,38,187.0,164.0,208.0,monthly,v1,""
 punjab,2026,10,392.3,370.5,416.9,716.0,1096.0,980,1459,1.0,1.0,V,provisional|overpass_timing,0.08,0,0,1096.0,1042.0,1149.1,monthly,v1,""
 punjab,2026,11,1371.7,1295.6,1458.6,3423.0,3750.0,5909,5279,1.0,1.0,V2,provisional|overpass_timing,0.33,10,10,3588.4,3499.3,3686.0,monthly,v1,Detection issue likely
+punjab,2026,12,13.5,10.7,16.4,8.0,73.0,6,81,0.75,1.0,V2,mtd|provisional,1.22,48,67,69.6,56.3,83.0,monthly,v1,""
 madagascar,2001,1,208.1,157.4,275.1,43.0,,53,,1.0,,T,uncertain|terra_only,0.8,15,55,,,,monthly,v1,""
 madagascar,2001,2,18.7,6.9,34.5,5.0,,5,,1.0,,T,uncertain|terra_only,0.25,0,10,,,,monthly,v1,""
 madagascar,2001,3,130.2,97.5,164.9,40.0,,50,,1.0,,T,uncertain|terra_only,1.29,48,67,,,,monthly,v1,""
@@ -622,6 +623,7 @@ madagascar,2026,8,5665.0,5505.6,5809.4,4786.0,19791.4,7097,36499,1.0,0.9677,V,pr
 madagascar,2026,9,6077.3,5951.8,6205.7,5696.0,22442.0,8478,45949,1.0,1.0,V,provisional,0.87,29,29,22442.0,22193.9,22691.0,monthly,v1,""
 madagascar,2026,10,5612.0,5463.9,5739.1,5578.0,21671.0,8864,46581,1.0,1.0,V,provisional,0.72,5,5,21671.0,21443.8,21910.0,monthly,v1,""
 madagascar,2026,11,5116.4,4841.0,5364.2,5271.0,22511.0,8036,44702,1.0,1.0,V2,provisional,0.95,38,48,21921.2,21697.2,22163.7,monthly,v1,""
+madagascar,2026,12,95.2,87.3,103.0,30.7,534.0,26,971,0.75,1.0,V2,mtd|provisional,0.6,5,5,518.6,484.5,555.5,monthly,v1,Detection issue likely
 se_australia,2001,1,553.1,455.8,678.5,197.0,,370,,1.0,,T,terra_only,2.17,70,80,,,,pooled,v1,""
 se_australia,2001,2,468.9,389.6,576.7,167.0,,287,,1.0,,T,terra_only,1.29,52,86,,,,pooled,v1,""
 se_australia,2001,3,1066.9,898.2,1288.8,380.0,,717,,1.0,,T,terra_only,1.29,52,76,,,,pooled,v1,""
@@ -933,6 +935,7 @@ se_australia,2026,8,883.0,812.2,957.1,526.0,2155.5,780,4148,1.0,0.9677,V,provisi
 se_australia,2026,9,1261.8,1163.0,1375.1,873.0,3080.0,1640,10895,1.0,1.0,V,provisional,1.35,86,90,3080.0,2999.8,3172.1,pooled,v1,""
 se_australia,2026,10,283.9,256.0,312.5,171.0,693.0,274,1793,1.0,1.0,V,provisional,0.57,10,14,693.0,650.0,731.0,pooled,v1,""
 se_australia,2026,11,327.5,295.3,360.7,250.0,821.0,391,2119,1.0,1.0,V2,provisional,0.98,43,52,799.4,758.5,846.1,pooled,v1,""
+se_australia,2026,12,31.5,25.5,37.7,26.7,79.0,28,216,0.75,1.0,V2,mtd|provisional,2.09,66,86,76.9,63.2,90.6,pooled,v1,""
 mauritius,2001,1,0.0,0.0,0.0,0.0,,0,,1.0,,T,terra_only,,60,60,,,,monthly,v1,""
 mauritius,2001,2,0.0,0.0,0.0,0.0,,0,,1.0,,T,terra_only,,52,52,,,,monthly,v1,""
 mauritius,2001,3,2.8,0.0,8.7,1.0,,1,,1.0,,T,uncertain|terra_only,43.07,48,95,,,,monthly,v1,""
@@ -1244,6 +1247,7 @@ mauritius,2026,8,1.6,0.6,2.7,2.0,7.2,3,8,1.0,0.9677,V,provisional|uncertain,0.58
 mauritius,2026,9,4.9,2.8,7.3,4.0,14.0,5,20,1.0,1.0,V,provisional|uncertain,0.8,10,57,14.0,8.0,20.0,monthly,v1,""
 mauritius,2026,10,4.0,2.3,5.8,2.0,20.0,3,34,1.0,1.0,V,provisional|uncertain,0.59,10,43,20.0,13.0,28.0,monthly,v1,""
 mauritius,2026,11,1.8,1.0,3.1,3.0,12.0,4,12,1.0,1.0,V2,provisional|uncertain,0.68,14,52,10.1,5.9,15.1,monthly,v1,""
+mauritius,2026,12,0.0,0.0,0.0,0.0,0.0,0,0,0.75,1.0,V2,mtd|provisional,,52,52,0.0,0.0,0.0,monthly,v1,""
 nt_savanna,2001,1,1999.0,1897.1,2143.4,1211.0,,3369,,1.0,,T,terra_only,8.47,95,95,,,,monthly,v1,""
 nt_savanna,2001,2,227.3,197.7,272.6,130.0,,295,,1.0,,T,terra_only,2.04,76,90,,,,monthly,v1,""
 nt_savanna,2001,3,434.2,378.6,496.8,219.0,,485,,1.0,,T,terra_only,2.84,81,81,,,,monthly,v1,""
@@ -1555,6 +1559,7 @@ nt_savanna,2026,8,3827.6,3683.4,3982.1,3538.0,6763.2,8248,39687,1.0,0.9677,V,pro
 nt_savanna,2026,9,3630.3,3438.7,3767.8,3266.0,6045.0,7854,41382,1.0,1.0,V,provisional,1.16,52,57,6045.0,5931.7,6171.1,monthly,v1,""
 nt_savanna,2026,10,4061.3,3868.6,4218.4,3866.0,6628.0,10478,47978,1.0,1.0,V,provisional,1.17,52,52,6628.0,6496.9,6745.0,monthly,v1,""
 nt_savanna,2026,11,2791.9,2629.3,2986.6,2414.0,4815.0,6134,28589,1.0,1.0,V2,provisional,1.13,57,57,4630.1,4531.0,4740.7,monthly,v1,""
+nt_savanna,2026,12,162.9,145.5,178.5,246.7,270.0,438,2021,0.75,1.0,V2,mtd|provisional,1.86,71,81,264.6,240.1,292.0,monthly,v1,""
 ne_india,2001,1,824.7,699.7,960.2,133.0,,194,,1.0,,T,terra_only,1.48,60,90,,,,monthly,v1,""
 ne_india,2001,2,1448.8,1299.4,1625.4,267.0,,410,,1.0,,T,terra_only,1.42,62,86,,,,monthly,v1,""
 ne_india,2001,3,6795.0,6117.4,7635.7,1397.0,,2355,,1.0,,T,terra_only,1.35,67,81,,,,monthly,v1,""
@@ -1866,6 +1871,7 @@ ne_india,2026,8,16.0,9.7,22.7,2.0,25.8,2,27,1.0,0.9677,V,provisional|uncertain,2
 ne_india,2026,9,53.4,40.4,66.6,21.0,101.0,24,154,1.0,1.0,V,provisional,6.31,95,95,101.0,84.0,119.0,monthly,v1,""
 ne_india,2026,10,74.3,63.6,85.8,59.0,421.0,85,596,1.0,1.0,V,provisional,2.28,95,95,421.0,387.9,450.0,monthly,v1,""
 ne_india,2026,11,85.7,75.0,96.9,27.0,421.0,28,561,1.0,1.0,V2,provisional,1.25,57,76,408.2,379.1,441.2,monthly,v1,""
+ne_india,2026,12,18.0,14.1,22.2,13.3,63.0,10,98,0.75,1.0,V2,mtd|provisional,1.86,81,90,59.4,47.2,71.7,monthly,v1,""
 tanzania,2001,1,24.6,8.0,42.8,6.0,,13,,1.0,,T,uncertain|terra_only,0.18,0,0,,,,monthly,v1,""
 tanzania,2001,2,69.8,40.3,101.7,14.0,,14,,1.0,,T,uncertain|terra_only,0.31,0,14,,,,monthly,v1,""
 tanzania,2001,3,213.4,172.3,260.0,64.0,,84,,1.0,,T,terra_only,1.11,43,67,,,,monthly,v1,""
@@ -2177,6 +2183,7 @@ tanzania,2026,8,8844.8,8583.8,9125.9,7872.0,28114.9,12561,64886,1.0,0.9677,V,pro
 tanzania,2026,9,7874.3,7671.8,8041.5,7379.0,29794.0,10895,63611,1.0,1.0,V,provisional,0.9,38,38,29794.0,29522.9,30084.0,monthly,v1,""
 tanzania,2026,10,7427.4,7126.3,7669.9,8274.0,32326.0,13081,70638,1.0,1.0,V,provisional,1.08,57,67,32326.0,32038.0,32596.2,monthly,v1,""
 tanzania,2026,11,3378.3,3246.8,3519.6,3622.0,18141.0,6020,34749,1.0,1.0,V2,provisional,1.25,67,71,17928.8,17726.1,18150.1,monthly,v1,""
+tanzania,2026,12,165.7,146.0,182.5,189.3,1216.0,197,1968,0.75,1.0,V2,mtd|provisional,5.29,95,95,1194.4,1143.3,1250.3,monthly,v1,Detection issue likely
 sudan,2001,1,2359.8,2255.6,2469.9,1214.0,,1870,,1.0,,T,terra_only,1.09,60,75,,,,monthly,v1,""
 sudan,2001,2,1789.6,1698.7,1889.6,939.0,,1452,,1.0,,T,terra_only,1.2,67,81,,,,monthly,v1,""
 sudan,2001,3,1021.0,948.5,1087.0,539.0,,843,,1.0,,T,terra_only,0.78,19,38,,,,monthly,v1,""
@@ -2488,6 +2495,7 @@ sudan,2026,8,24.9,19.2,32.0,29.0,181.9,37,302,1.0,0.9677,V,provisional|uncertain
 sudan,2026,9,26.6,21.1,31.9,22.0,117.0,27,205,1.0,1.0,V,provisional,0.76,10,38,117.0,100.0,133.0,monthly,v1,""
 sudan,2026,10,3982.6,3831.2,4103.7,2752.0,10594.0,4553,31934,1.0,1.0,V,provisional,1.57,95,95,10594.0,10440.0,10744.1,monthly,v1,""
 sudan,2026,11,5646.8,5495.1,5814.5,4261.0,13327.0,7278,38038,1.0,1.0,V2,provisional,0.8,0,5,13083.1,12909.4,13271.6,monthly,v1,Not checkable yet
+sudan,2026,12,192.5,176.1,209.1,189.3,475.0,230,1096,0.75,1.0,V2,mtd|provisional,0.55,5,10,471.3,436.6,507.0,monthly,v1,Not checkable yet
 mato_grosso,2001,1,441.1,388.2,521.1,208.0,,233,,1.0,,T,terra_only,0.88,25,50,,,,monthly,v1,""
 mato_grosso,2001,2,869.2,774.1,986.2,393.0,,443,,1.0,,T,terra_only,2.5,86,90,,,,monthly,v1,""
 mato_grosso,2001,3,378.0,332.4,427.6,175.0,,199,,1.0,,T,terra_only,0.48,10,19,,,,monthly,v1,""
@@ -2799,3 +2807,4 @@ mato_grosso,2026,8,2770.3,2696.6,2841.4,2350.0,5044.7,6072,27861,1.0,0.9677,V,pr
 mato_grosso,2026,9,1963.0,1887.2,2031.4,1706.0,3703.0,3683,16467,1.0,1.0,V,provisional,0.25,0,0,3703.0,3604.9,3795.1,monthly,v1,""
 mato_grosso,2026,10,729.0,688.9,767.3,771.0,1801.0,1321,5121,1.0,1.0,V,provisional,0.19,0,0,1801.0,1736.0,1864.0,monthly,v1,""
 mato_grosso,2026,11,355.0,324.2,390.9,401.0,780.0,638,1764,1.0,1.0,V2,provisional,0.29,0,5,773.7,733.0,820.4,monthly,v1,Detection issue likely
+mato_grosso,2026,12,71.4,59.0,86.1,32.0,110.0,52,345,0.75,1.0,V2,mtd|provisional,2.34,71,81,103.2,88.2,119.2,monthly,v1,""
