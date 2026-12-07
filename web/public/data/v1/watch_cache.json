@@ -1,6 +1,6 @@
 {
- "data_end": "2026-12-04",
- "generated": "2026-12-05T13:43:55.192Z",
+ "data_end": "2026-12-06",
+ "generated": "2026-12-07T16:12:11.349Z",
  "briefings": {
   "punjab|responder": {
    "answer": "November 2026 recorded 1,341 fire-days, which is 0.3× typical and far below the typical 4,130 fire-days. Part of the drop may be fires burning after the satellite pass that are no longer detected. The agentic check verdict is Detection issue likely, with detection times showing a timing shift of 0.04 mean hour shift h.",
@@ -433,267 +433,6 @@
          "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
         ],
         "checked_at": "2026-11-29T13:46Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    }
-   ]
-  },
-  "madagascar|responder": {
-   "answer": "December 2026 recorded 95 fire-days (0.6× typical, 5th percentile), while November 2026 recorded 5,116 fire-days (1× typical, 38th–48th percentile). The agentic check verdict is \"Detection issue likely\", with main evidence including a mean hour shift of 0.14h and a night share vs baseline of 1.709.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-03T04:16:56.128Z",
-   "status": "Unusually low",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
-      "region": "madagascar"
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–2 only, compared with the same days of baseline years\",\"fire_days\":95,\"range_90\":[87,103],\"typical_fire_days\":159,\"baseline\":\"2003…",
-     "result": {
-      "region": "Madagascar",
-      "month": "December 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–2 only, compared with the same days of baseline years",
-      "fire_days": 95,
-      "range_90": [
-       87,
-       103
-      ],
-      "typical_fire_days": 159,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.6,
-      "percentile": "5th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 20,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 26,
-       "viirs": 971
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ],
-      "last_complete_month": {
-       "region": "Madagascar",
-       "month": "November 2026",
-       "unit": "MODIS-equivalent fire-days",
-       "month_to_date": false,
-       "fire_days": 5116,
-       "range_90": [
-        4841,
-        5364
-       ],
-       "typical_fire_days": 5358,
-       "baseline": "2003–2022",
-       "ratio_to_typical": 1,
-       "percentile": "38th–48th percentile",
-       "return_period_years": null,
-       "beyond_baseline_record": false,
-       "rank_among_years_for_this_month": 14,
-       "too_little_fire_to_judge": false,
-       "raw_hotspots": {
-        "modis": 8036,
-        "viirs": 44702
-       },
-       "flags": [
-        "provisional"
-       ],
-       "caveats": [
-        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-       ]
-      }
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "mode": "longterm",
-      "region": "madagascar"
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.09,\"night_shar…",
-     "result": {
-      "region": "Madagascar",
-      "checks": [
-       {
-        "month": "2026-12",
-        "flag": "far below normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: detection times shifted",
-        "detection_times": {
-         "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.09,
-         "night_share_vs_baseline": 1.709,
-         "mean_hour_shift_h": 0.14,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-12-03T04:16Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    }
-   ]
-  },
-  "madagascar|scientist": {
-   "answer": "In December 2026, Madagascar recorded 95 MODIS-equivalent fire-days for the month-to-date (days 1–2 only), which is far below the typical 159 fire-days for the same days in the 2003–2022 baseline (90% range: 87 to 103 fire-days), ranking 20th among years for this month at the 5th percentile (0.6× typical). In November 2026, the region recorded 5,116 MODIS-equivalent fire-days compared with the typical 5,358 fire-days (90% range: 4,841 to 5,364 fire-days), ranking 14th at the 38th–48th percentile (1.0× typical). All numbers are MODIS-equivalent fire-days. The agentic check verdict is \"Detection issue likely\" based on rule R3: detection times shifted (night share vs baseline 1.709, mean hour shift 0.14 h, aqua to viirs vs baseline 0.09), while MCD64A1 is published about 1–2 months after the month ends and geostationary data access is pending. Method: see the Proof page.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-03T04:17:01.963Z",
-   "status": "Unusually low",
-   "trace": [
-    {
-     "tool": "get_month",
-     "args": {
-      "mode": "longterm",
-      "region": "madagascar",
-      "month": 12,
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–2 only, compared with the same days of baseline years\",\"fire_days\":95,\"range_90\":[87,103],\"typical_fire_days\":159,\"baseline\":\"2003…",
-     "result": {
-      "region": "Madagascar",
-      "month": "December 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–2 only, compared with the same days of baseline years",
-      "fire_days": 95,
-      "range_90": [
-       87,
-       103
-      ],
-      "typical_fire_days": 159,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 0.6,
-      "percentile": "5th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 20,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 26,
-       "viirs": 971
-      },
-      "flags": [
-       "mtd",
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_month",
-     "args": {
-      "month": 11,
-      "region": "madagascar",
-      "mode": "longterm",
-      "year": 2026
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":5116,\"range_90\":[4841,5364],\"typical_fire_days\":5358,\"baseline\":\"2003–2022\",\"ratio_to_typical\":1,\"percentile\":\"38th–48th…",
-     "result": {
-      "region": "Madagascar",
-      "month": "November 2026",
-      "unit": "MODIS-equivalent fire-days",
-      "month_to_date": false,
-      "fire_days": 5116,
-      "range_90": [
-       4841,
-       5364
-      ],
-      "typical_fire_days": 5358,
-      "baseline": "2003–2022",
-      "ratio_to_typical": 1,
-      "percentile": "38th–48th percentile",
-      "return_period_years": null,
-      "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 14,
-      "too_little_fire_to_judge": false,
-      "raw_hotspots": {
-       "modis": 8036,
-       "viirs": 44702
-      },
-      "flags": [
-       "provisional"
-      ],
-      "caveats": [
-       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
-     }
-    },
-    {
-     "tool": "get_agent_check",
-     "args": {
-      "year": 2026,
-      "region": "madagascar",
-      "month": 12
-     },
-     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.09,\"night_shar…",
-     "result": {
-      "region": "Madagascar",
-      "checks": [
-       {
-        "month": "2026-12",
-        "flag": "far below normal",
-        "verdict": "Detection issue likely",
-        "rule": "R3: detection times shifted",
-        "detection_times": {
-         "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.09,
-         "night_share_vs_baseline": 1.709,
-         "mean_hour_shift_h": 0.14,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-12-03T04:16Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -1300,6 +1039,304 @@
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
         "checked_at": "2026-12-05T13:43Z"
+       }
+      ],
+      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
+     }
+    }
+   ]
+  },
+  "madagascar|responder": {
+   "answer": "December 2026 has 317 fire-days (0.6× typical, typical is 537 fire-days), and November 2026 has 5,116 fire-days (1× typical, typical is 5,358 fire-days). The agentic check verdict is Not checkable yet because the MCD64A1 burned area is published 1–2 months after the month ends and Meteosat check is pending access.",
+   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+   "verified": true,
+   "model": "gemini-3.5-flash-lite",
+   "generated": "2026-12-07T16:11:59.197Z",
+   "status": "Unusually low",
+   "trace": [
+    {
+     "tool": "get_month",
+     "args": {
+      "region": "madagascar",
+      "year": 2026,
+      "mode": "longterm",
+      "month": 12
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–6 only, compared with the same days of baseline years\",\"fire_days\":317,\"range_90\":[302,334],\"typical_fire_days\":537,\"baseline\":\"20…",
+     "result": {
+      "region": "Madagascar",
+      "month": "December 2026",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": "days 1–6 only, compared with the same days of baseline years",
+      "fire_days": 317,
+      "range_90": [
+       302,
+       334
+      ],
+      "typical_fire_days": 537,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 0.6,
+      "percentile": "10th percentile",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 19,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 325,
+       "viirs": 3044
+      },
+      "flags": [
+       "mtd",
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "This month is not over yet, so it is compared with the same days in past years.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ]
+     }
+    },
+    {
+     "tool": "get_month",
+     "args": {
+      "mode": "longterm",
+      "year": 2026,
+      "month": 11,
+      "region": "madagascar"
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":5116,\"range_90\":[4841,5364],\"typical_fire_days\":5358,\"baseline\":\"2003–2022\",\"ratio_to_typical\":1,\"percentile\":\"38th–48th…",
+     "result": {
+      "region": "Madagascar",
+      "month": "November 2026",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": false,
+      "fire_days": 5116,
+      "range_90": [
+       4841,
+       5364
+      ],
+      "typical_fire_days": 5358,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 1,
+      "percentile": "38th–48th percentile",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 14,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 8036,
+       "viirs": 44702
+      },
+      "flags": [
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ]
+     }
+    },
+    {
+     "tool": "get_agent_check",
+     "args": {
+      "region": "madagascar"
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_vii…",
+     "result": {
+      "region": "Madagascar",
+      "checks": [
+       {
+        "month": "2026-12",
+        "flag": "far below normal",
+        "verdict": "Not checkable yet",
+        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+        "detection_times": {
+         "signal": "no_timing_shift",
+         "aqua_to_viirs_vs_baseline": 0.844,
+         "night_share_vs_baseline": 1.282,
+         "mean_hour_shift_h": -0.12,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "pending_access",
+         "share_outside_polar_hours": null,
+         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2026-12-07T16:11Z"
+       }
+      ],
+      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
+     }
+    }
+   ]
+  },
+  "madagascar|scientist": {
+   "answer": "In December 2026 so far (days 1–6 only, compared with the same days of baseline years), Madagascar recorded 317 MODIS-equivalent fire-days, which is 0.6× typical and at the 10th percentile of the 2003–2022 baseline (typical 537 fire-days, 90% range [302, 334]). In November 2026, Madagascar recorded 5,116 MODIS-equivalent fire-days, which is 1× typical and at the 38th–48th percentile (typical 5,358 fire-days, 90% range [4,841, 5,364]). All numbers are MODIS-equivalent fire-days. The verdict of the agentic check for December 2026 is Not checkable yet, because MCD64A1 burned area is published 1–2 months after the month ends and Meteosat check is pending access. Method: see the Proof page.",
+   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+   "verified": true,
+   "model": "gemini-3.5-flash-lite",
+   "generated": "2026-12-07T16:12:09.848Z",
+   "status": "Unusually low",
+   "trace": [
+    {
+     "tool": "get_month",
+     "args": {
+      "mode": "longterm",
+      "region": "madagascar"
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–6 only, compared with the same days of baseline years\",\"fire_days\":317,\"range_90\":[302,334],\"typical_fire_days\":537,\"baseline\":\"20…",
+     "result": {
+      "region": "Madagascar",
+      "month": "December 2026",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": "days 1–6 only, compared with the same days of baseline years",
+      "fire_days": 317,
+      "range_90": [
+       302,
+       334
+      ],
+      "typical_fire_days": 537,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 0.6,
+      "percentile": "10th percentile",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 19,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 325,
+       "viirs": 3044
+      },
+      "flags": [
+       "mtd",
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "This month is not over yet, so it is compared with the same days in past years.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ],
+      "last_complete_month": {
+       "region": "Madagascar",
+       "month": "November 2026",
+       "unit": "MODIS-equivalent fire-days",
+       "month_to_date": false,
+       "fire_days": 5116,
+       "range_90": [
+        4841,
+        5364
+       ],
+       "typical_fire_days": 5358,
+       "baseline": "2003–2022",
+       "ratio_to_typical": 1,
+       "percentile": "38th–48th percentile",
+       "return_period_years": null,
+       "beyond_baseline_record": false,
+       "rank_among_years_for_this_month": 14,
+       "too_little_fire_to_judge": false,
+       "raw_hotspots": {
+        "modis": 8036,
+        "viirs": 44702
+       },
+       "flags": [
+        "provisional"
+       ],
+       "caveats": [
+        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+       ]
+      }
+     }
+    },
+    {
+     "tool": "get_month",
+     "args": {
+      "region": "madagascar",
+      "mode": "longterm",
+      "month": 11,
+      "year": 2026
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":5116,\"range_90\":[4841,5364],\"typical_fire_days\":5358,\"baseline\":\"2003–2022\",\"ratio_to_typical\":1,\"percentile\":\"38th–48th…",
+     "result": {
+      "region": "Madagascar",
+      "month": "November 2026",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": false,
+      "fire_days": 5116,
+      "range_90": [
+       4841,
+       5364
+      ],
+      "typical_fire_days": 5358,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 1,
+      "percentile": "38th–48th percentile",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 14,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 8036,
+       "viirs": 44702
+      },
+      "flags": [
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ]
+     }
+    },
+    {
+     "tool": "get_agent_check",
+     "args": {
+      "region": "madagascar"
+     },
+     "result_summary": "{\"region\":\"Madagascar\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_vii…",
+     "result": {
+      "region": "Madagascar",
+      "checks": [
+       {
+        "month": "2026-12",
+        "flag": "far below normal",
+        "verdict": "Not checkable yet",
+        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+        "detection_times": {
+         "signal": "no_timing_shift",
+         "aqua_to_viirs_vs_baseline": 0.844,
+         "night_share_vs_baseline": 1.282,
+         "mean_hour_shift_h": -0.12,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "pending_access",
+         "share_outside_polar_hours": null,
+         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2026-12-07T16:11Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
