@@ -1,7 +1,7 @@
 {
  "region": "mauritius",
  "name": "Mauritius (incl. Rodrigues)",
- "data_end": "2026-12-06",
+ "data_end": "2026-12-07",
  "baseline": [
   2003,
   2022
@@ -258,10 +258,10 @@
  "current": {
   "y": 2026,
   "m": 12,
-  "days": 6,
+  "days": 7,
   "so_far": 0.0,
-  "typical_so_far": 0.3,
-  "typical_so_far_app": 0.3,
+  "typical_so_far": 0.4,
+  "typical_so_far_app": 0.4,
   "typical": 0.9,
   "p10": 0.0,
   "p90": 2.6,
