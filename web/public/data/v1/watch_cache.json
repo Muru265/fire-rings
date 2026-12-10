@@ -1,6 +1,6 @@
 {
- "data_end": "2026-12-08",
- "generated": "2026-12-09T18:24:01.906Z",
+ "data_end": "2026-12-09",
+ "generated": "2026-12-10T20:09:41.976Z",
  "briefings": {
   "mato_grosso|responder": {
    "answer": "November 2026 recorded 349 MODIS-equivalent fire-days compared to a typical 1,244 fire-days, which is 0.3× typical and below every year in the 2003–2022 baseline. The agentic check verdict is Detection issue likely, based on the signal that geostationary sees fires outside polar overpass hours (share outside polar hours 0.547).",
@@ -831,41 +831,41 @@
    ]
   },
   "punjab|responder": {
-   "answer": "December 2026 recorded 31 fire-days (0.6× typical, 56 fire-days). November 2026 recorded 1,372 fire-days (0.3× typical, 4,130 fire-days). The agentic check verdict is \"Detection issue likely\" because detection times shifted (night share vs baseline 3.129, aqua to viirs vs baseline 0.728), while burned area is not yet published.",
+   "answer": "December 2026 recorded 33 MODIS-equivalent fire-days (0.5× typical), while November 2026 recorded 1,372 MODIS-equivalent fire-days (0.3× typical). Part of the drop may be fires burning after the satellite pass that are no longer detected. The agentic check verdict for November 2026 is Detection issue likely based on detection times shifted, and December 2026 is Not checkable yet because MCD64A1 burned area is not yet published.",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-09T18:23:49.813Z",
+   "generated": "2026-12-10T20:09:23.734Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "mode": "longterm",
-      "region": "punjab"
+      "region": "punjab",
+      "mode": "longterm"
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–8 only, compared with the same days of baseline years\",\"fire_days\":31,\"range_90\":[26,36],\"typical_fire_days\":56,\"baseline\":\"20…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–9 only, compared with the same days of baseline years\",\"fire_days\":33,\"range_90\":[28,38],\"typical_fire_days\":63,\"baseline\":\"20…",
      "result": {
       "region": "Punjab–Haryana",
       "month": "December 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–8 only, compared with the same days of baseline years",
-      "fire_days": 31,
+      "month_to_date": "days 1–9 only, compared with the same days of baseline years",
+      "fire_days": 33,
       "range_90": [
-       26,
-       36
+       28,
+       38
       ],
-      "typical_fire_days": 56,
+      "typical_fire_days": 63,
       "baseline": "2003–2022",
-      "ratio_to_typical": 0.6,
+      "ratio_to_typical": 0.5,
       "percentile": "0th–10th percentile",
       "return_period_years": null,
       "beyond_baseline_record": false,
       "rank_among_years_for_this_month": 20,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 17,
-       "viirs": 202
+       "modis": 29,
+       "viirs": 218
       },
       "flags": [
        "mtd",
@@ -913,24 +913,23 @@
     {
      "tool": "get_agent_check",
      "args": {
-      "region": "punjab",
-      "year": 2026,
-      "month": 12
+      "mode": "longterm",
+      "region": "punjab"
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.728,\"night…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":2.763,\"night…",
      "result": {
       "region": "Punjab–Haryana",
       "checks": [
        {
-        "month": "2026-12",
+        "month": "2026-11",
         "flag": "far below normal",
         "verdict": "Detection issue likely",
         "rule": "R3: detection times shifted",
         "detection_times": {
          "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.728,
-         "night_share_vs_baseline": 3.129,
-         "mean_hour_shift_h": 0.02,
+         "aqua_to_viirs_vs_baseline": 2.763,
+         "night_share_vs_baseline": 8.481,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -949,7 +948,37 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-12-09T18:23Z"
+        "checked_at": "2026-12-10T20:08Z"
+       },
+       {
+        "month": "2026-12",
+        "flag": "far below normal",
+        "verdict": "Not checkable yet",
+        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+        "detection_times": {
+         "signal": "no_timing_shift",
+         "aqua_to_viirs_vs_baseline": 1.098,
+         "night_share_vs_baseline": 3.082,
+         "mean_hour_shift_h": 0.04,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "not_covered",
+         "share_outside_polar_hours": null,
+         "note": "no geostationary check for this region yet (Himawari for Australia, INSAT for India: future work)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2026-12-10T20:08Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
@@ -958,43 +987,41 @@
    ]
   },
   "punjab|scientist": {
-   "answer": "For December 2026 (days 1–8 only), Punjab–Haryana recorded 31 MODIS-equivalent fire-days compared with a typical value of 56 (0.6× typical, 0th–10th percentile, 90% range 26 to 36, baseline 2003–2022). For the full month of November 2026, it recorded 1,372 MODIS-equivalent fire-days compared with a typical value of 4,130 (0.3× typical, 10th percentile, 90% range 1,296 to 1,459, baseline 2003–2022). Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted. The agentic check verdict is Detection issue likely; main evidence: detection times shifted (night share vs baseline 3.129, aqua to viirs vs baseline 0.728), while MCD64A1 burned area is not_yet_published. Method: see the Proof page.",
+   "answer": "In December 2026 so far, Punjab–Haryana recorded 33 MODIS-equivalent fire-days compared with a typical 63 fire-days (0.5× typical, 0th–10th percentile, 90% range 28–38, baseline 2003–2022). In November 2026, the region recorded 1,372 fire-days compared with a typical 4,130 fire-days (0.3× typical, 10th percentile, 90% range 1,296–1,459, rank 21 among years for this month). Part of the drop may be fires burning after the satellite pass that are no longer detected. Method: see the Proof page. For November 2026, the agentic check verdict is Detection issue likely, based on a timing shift in detection times.",
    "caveat": "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-09T18:24:00.404Z",
+   "generated": "2026-12-10T20:09:40.474Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
-      "region": "punjab",
-      "month": 12,
-      "year": 2026,
-      "mode": "longterm"
+      "mode": "longterm",
+      "region": "punjab"
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–8 only, compared with the same days of baseline years\",\"fire_days\":31,\"range_90\":[26,36],\"typical_fire_days\":56,\"baseline\":\"20…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–9 only, compared with the same days of baseline years\",\"fire_days\":33,\"range_90\":[28,38],\"typical_fire_days\":63,\"baseline\":\"20…",
      "result": {
       "region": "Punjab–Haryana",
       "month": "December 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–8 only, compared with the same days of baseline years",
-      "fire_days": 31,
+      "month_to_date": "days 1–9 only, compared with the same days of baseline years",
+      "fire_days": 33,
       "range_90": [
-       26,
-       36
+       28,
+       38
       ],
-      "typical_fire_days": 56,
+      "typical_fire_days": 63,
       "baseline": "2003–2022",
-      "ratio_to_typical": 0.6,
+      "ratio_to_typical": 0.5,
       "percentile": "0th–10th percentile",
       "return_period_years": null,
       "beyond_baseline_record": false,
       "rank_among_years_for_this_month": 20,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 17,
-       "viirs": 202
+       "modis": 29,
+       "viirs": 218
       },
       "flags": [
        "mtd",
@@ -1004,16 +1031,48 @@
        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
        "This month is not over yet, so it is compared with the same days in past years.",
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
-      ]
+      ],
+      "last_complete_month": {
+       "region": "Punjab–Haryana",
+       "month": "November 2026",
+       "unit": "MODIS-equivalent fire-days",
+       "month_to_date": false,
+       "fire_days": 1372,
+       "range_90": [
+        1296,
+        1459
+       ],
+       "typical_fire_days": 4130,
+       "baseline": "2003–2022",
+       "ratio_to_typical": 0.3,
+       "percentile": "10th percentile",
+       "return_period_years": null,
+       "beyond_baseline_record": false,
+       "rank_among_years_for_this_month": 21,
+       "too_little_fire_to_judge": false,
+       "raw_hotspots": {
+        "modis": 5909,
+        "viirs": 5279
+       },
+       "flags": [
+        "provisional",
+        "overpass_timing"
+       ],
+       "caveats": [
+        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+        "Detected at satellite overpass times; burning has reportedly shifted to late afternoon, so recent seasons may be undercounted.",
+        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+       ]
+      }
      }
     },
     {
      "tool": "get_month",
      "args": {
+      "mode": "longterm",
       "year": 2026,
       "month": 11,
-      "region": "punjab",
-      "mode": "longterm"
+      "region": "punjab"
      },
      "result_summary": "{\"region\":\"Punjab–Haryana\",\"month\":\"November 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":1372,\"range_90\":[1296,1459],\"typical_fire_days\":4130,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.3,\"percentile\":\"10t…",
      "result": {
@@ -1052,24 +1111,23 @@
     {
      "tool": "get_agent_check",
      "args": {
-      "month": 12,
-      "year": 2026,
-      "region": "punjab"
+      "region": "punjab",
+      "mode": "longterm"
      },
-     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.728,\"night…",
+     "result_summary": "{\"region\":\"Punjab–Haryana\",\"checks\":[{\"month\":\"2026-11\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":2.763,\"night…",
      "result": {
       "region": "Punjab–Haryana",
       "checks": [
        {
-        "month": "2026-12",
+        "month": "2026-11",
         "flag": "far below normal",
         "verdict": "Detection issue likely",
         "rule": "R3: detection times shifted",
         "detection_times": {
          "signal": "timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.728,
-         "night_share_vs_baseline": 3.129,
-         "mean_hour_shift_h": 0.02,
+         "aqua_to_viirs_vs_baseline": 2.763,
+         "night_share_vs_baseline": 8.481,
+         "mean_hour_shift_h": 0.04,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -1088,7 +1146,37 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-12-09T18:23Z"
+        "checked_at": "2026-12-10T20:08Z"
+       },
+       {
+        "month": "2026-12",
+        "flag": "far below normal",
+        "verdict": "Not checkable yet",
+        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+        "detection_times": {
+         "signal": "no_timing_shift",
+         "aqua_to_viirs_vs_baseline": 1.098,
+         "night_share_vs_baseline": 3.082,
+         "mean_hour_shift_h": 0.04,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "not_covered",
+         "share_outside_polar_hours": null,
+         "note": "no geostationary check for this region yet (Himawari for Australia, INSAT for India: future work)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2026-12-10T20:08Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."

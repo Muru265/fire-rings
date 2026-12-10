@@ -1,7 +1,7 @@
 {
  "region": "se_australia",
  "name": "SE Australia (NSW + VIC)",
- "data_end": "2026-12-08",
+ "data_end": "2026-12-09",
  "baseline": [
   2003,
   2022
@@ -848,18 +848,18 @@
  "current": {
   "y": 2026,
   "m": 12,
-  "days": 8,
-  "so_far": 99.7,
-  "typical_so_far": 61.1,
-  "typical_so_far_app": 61.1,
+  "days": 9,
+  "so_far": 110.5,
+  "typical_so_far": 70.9,
+  "typical_so_far_app": 70.9,
   "typical": 233.3,
   "p10": 70.3,
   "p90": 727.3,
-  "projection": 380.8,
+  "projection": 363.8,
   "checkpoint": 10,
   "range": [
-   255.1,
-   503.0
+   243.7,
+   480.5
   ],
   "better": "projection",
   "reason": null,
