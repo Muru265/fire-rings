@@ -1,6 +1,6 @@
 {
  "version": "v1",
- "data_end": "2026-12-09",
+ "data_end": "2026-12-10",
  "rules": {
   "alert_pct": 95,
   "far_above_pct": 90,
@@ -175,15 +175,15 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 32.9,
-     "lo": 28.2,
-     "hi": 38.0,
-     "median": 62.5,
-     "ratio": 0.53,
+     "days": 10,
+     "value": 33.3,
+     "lo": 28.6,
+     "hi": 38.4,
+     "median": 68.2,
+     "ratio": 0.49,
      "pct": [
       0,
-      10
+      5
      ],
      "return_period": null,
      "beyond_record": false,
@@ -424,7 +424,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -479,7 +479,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     },
     {
      "region": "punjab",
@@ -489,15 +489,15 @@
      "kind": "current",
      "check": "mtd",
      "status": "Unusually low",
-     "verdict": "Not checkable yet",
-     "rule": "R5: no burned-area answer yet and no detection-issue evidence",
+     "verdict": "Detection issue likely",
+     "rule": "R3: detection times shifted",
      "signals": {
-      "detection_times": "no_timing_shift",
+      "detection_times": "timing_shift",
       "burned_area": "not_yet_published",
       "geostationary": "not_covered"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×1.098, night share ×3.082 vs same month 2013–2019; mean VIIRS hour +0.04 h → no shift.",
+      "Detection times: Aqua÷VIIRS ×1.09, night share ×3.14 vs same month 2013–2019; mean VIIRS hour +0.05 h → shift.",
       "Burned area (MCD64A1): not yet published for this month."
      ],
      "trace": [
@@ -513,25 +513,27 @@
         "source": "NASA FIRMS (MODIS/VIIRS)",
         "month": "2026-12",
         "baseline": "same month 2013–2019",
-        "signal": "no_timing_shift",
-        "reasons": [],
-        "viirs_day_celldays": 127,
+        "signal": "timing_shift",
+        "reasons": [
+         "night_share"
+        ],
+        "viirs_day_celldays": 128,
         "baseline_years": 7,
-        "aqua_viirs": 0.173,
+        "aqua_viirs": 0.172,
         "aqua_viirs_baseline": 0.158,
-        "aqua_viirs_rel": 1.098,
-        "night_share": 0.306,
+        "aqua_viirs_rel": 1.09,
+        "night_share": 0.312,
         "night_share_baseline": 0.099,
-        "night_share_rel": 3.082,
+        "night_share_rel": 3.14,
         "mean_hour": 13.17,
         "mean_hour_baseline": 13.13,
-        "mean_hour_shift": 0.04,
+        "mean_hour_shift": 0.05,
         "thresholds": {
          "aqua_viirs_x": 2.062,
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -572,13 +574,13 @@
        "tool": "verdict_rules",
        "input": {
         "direction": "down",
-        "A": "no_timing_shift",
+        "A": "timing_shift",
         "B": "not_yet_published",
         "C": "not_covered"
        },
        "result": {
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence"
+        "verdict": "Detection issue likely",
+        "rule": "R3: detection times shifted"
        }
       }
      ],
@@ -586,7 +588,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     }
    ]
   },
@@ -600,12 +602,12 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 436.2,
-     "lo": 415.7,
-     "hi": 457.8,
-     "median": 713.0,
-     "ratio": 0.61,
+     "days": 10,
+     "value": 459.0,
+     "lo": 436.5,
+     "hi": 481.7,
+     "median": 792.0,
+     "ratio": 0.58,
      "pct": [
       5,
       5
@@ -810,7 +812,7 @@
       "geostationary": "pending_access"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×0.738, night share ×1.277 vs same month 2013–2019; mean VIIRS hour -0.01 h → no shift.",
+      "Detection times: Aqua÷VIIRS ×0.819, night share ×1.244 vs same month 2013–2019; mean VIIRS hour -0.03 h → no shift.",
       "Burned area (MCD64A1): not yet published for this month.",
       "Geostationary: Meteosat check ready — waiting for data access."
      ],
@@ -829,23 +831,23 @@
         "baseline": "same month 2013–2019",
         "signal": "no_timing_shift",
         "reasons": [],
-        "viirs_day_celldays": 2340,
+        "viirs_day_celldays": 2458,
         "baseline_years": 7,
-        "aqua_viirs": 0.111,
+        "aqua_viirs": 0.123,
         "aqua_viirs_baseline": 0.151,
-        "aqua_viirs_rel": 0.738,
-        "night_share": 0.056,
+        "aqua_viirs_rel": 0.819,
+        "night_share": 0.055,
         "night_share_baseline": 0.044,
-        "night_share_rel": 1.277,
-        "mean_hour": 13.65,
+        "night_share_rel": 1.244,
+        "mean_hour": 13.63,
         "mean_hour_baseline": 13.66,
-        "mean_hour_shift": -0.01,
+        "mean_hour_shift": -0.03,
         "thresholds": {
          "aqua_viirs_x": 2.062,
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -902,7 +904,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     }
    ]
   },
@@ -916,17 +918,17 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 110.5,
-     "lo": 96.8,
-     "hi": 124.2,
-     "median": 70.9,
+     "days": 10,
+     "value": 129.2,
+     "lo": 114.2,
+     "hi": 144.7,
+     "median": 83.0,
      "ratio": 1.56,
      "pct": [
       67,
-      76
+      81
      ],
-     "return_period": 3.5,
+     "return_period": 3.8,
      "beyond_record": false,
      "guard": false,
      "flags": [
@@ -1111,15 +1113,15 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
+     "days": 10,
      "value": 0.0,
      "lo": 0.0,
      "hi": 0.0,
      "median": 0.4,
      "ratio": 0.0,
      "pct": [
-      29,
-      29
+      24,
+      24
      ],
      "return_period": null,
      "beyond_record": false,
@@ -1297,17 +1299,17 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 917.6,
-     "lo": 863.3,
-     "hi": 964.1,
-     "median": 338.3,
-     "ratio": 2.71,
+     "days": 10,
+     "value": 1079.3,
+     "lo": 1018.1,
+     "hi": 1131.3,
+     "median": 383.1,
+     "ratio": 2.82,
      "pct": [
       76,
-      76
+      81
      ],
-     "return_period": 4.2,
+     "return_period": 4.7,
      "beyond_record": false,
      "guard": false,
      "flags": [
@@ -1498,17 +1500,17 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 70.0,
-     "lo": 62.3,
-     "hi": 79.0,
-     "median": 38.3,
-     "ratio": 1.83,
+     "days": 10,
+     "value": 78.8,
+     "lo": 70.3,
+     "hi": 88.5,
+     "median": 43.5,
+     "ratio": 1.81,
      "pct": [
-      71,
+      67,
       90
      ],
-     "return_period": 5.1,
+     "return_period": 4.7,
      "beyond_record": false,
      "guard": false,
      "flags": [
@@ -1707,12 +1709,12 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 372.4,
-     "lo": 329.6,
-     "hi": 407.1,
-     "median": 182.9,
-     "ratio": 2.04,
+     "days": 10,
+     "value": 386.6,
+     "lo": 342.1,
+     "hi": 422.7,
+     "median": 200.0,
+     "ratio": 1.93,
      "pct": [
       86,
       90
@@ -1920,12 +1922,12 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 900.5,
-     "lo": 849.8,
-     "hi": 949.0,
-     "median": 1389.5,
-     "ratio": 0.65,
+     "days": 10,
+     "value": 975.9,
+     "lo": 921.0,
+     "hi": 1027.7,
+     "median": 1536.1,
+     "ratio": 0.64,
      "pct": [
       0,
       0
@@ -2191,7 +2193,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -2248,7 +2250,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     },
     {
      "region": "sudan",
@@ -2266,7 +2268,7 @@
       "geostationary": "pending_access"
      },
      "evidence": [
-      "Detection times: Aqua÷VIIRS ×0.825, night share ×1.119 vs same month 2013–2019; mean VIIRS hour +0.09 h → no shift.",
+      "Detection times: Aqua÷VIIRS ×0.831, night share ×1.099 vs same month 2013–2019; mean VIIRS hour +0.11 h → no shift.",
       "Burned area (MCD64A1): not yet published for this month.",
       "Geostationary: Meteosat check ready — waiting for data access."
      ],
@@ -2285,23 +2287,23 @@
         "baseline": "same month 2013–2019",
         "signal": "no_timing_shift",
         "reasons": [],
-        "viirs_day_celldays": 1631,
+        "viirs_day_celldays": 1766,
         "baseline_years": 7,
-        "aqua_viirs": 0.269,
+        "aqua_viirs": 0.271,
         "aqua_viirs_baseline": 0.326,
-        "aqua_viirs_rel": 0.825,
-        "night_share": 0.346,
+        "aqua_viirs_rel": 0.831,
+        "night_share": 0.339,
         "night_share_baseline": 0.309,
-        "night_share_rel": 1.119,
-        "mean_hour": 13.44,
+        "night_share_rel": 1.099,
+        "mean_hour": 13.46,
         "mean_hour_baseline": 13.35,
-        "mean_hour_shift": 0.09,
+        "mean_hour_shift": 0.11,
         "thresholds": {
          "aqua_viirs_x": 2.062,
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -2358,7 +2360,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     }
    ]
   },
@@ -2372,15 +2374,15 @@
      "y": 2026,
      "m": 12,
      "month": "Dec 2026",
-     "days": 9,
-     "value": 139.6,
-     "lo": 120.4,
-     "hi": 164.6,
-     "median": 212.1,
-     "ratio": 0.66,
+     "days": 10,
+     "value": 162.3,
+     "lo": 140.9,
+     "hi": 187.2,
+     "median": 226.5,
+     "ratio": 0.72,
      "pct": [
       24,
-      38
+      29
      ],
      "return_period": null,
      "beyond_record": false,
@@ -2618,7 +2620,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -2686,7 +2688,7 @@
         "images": 192,
         "sampling": "first full-disk image of each hour on days 1, 5, 9, 13, 17, 21, 25, 29 of the month",
         "satellite": "GOES-19",
-        "checked_at": "2026-12-10T20:08Z"
+        "checked_at": "2026-12-11T21:23Z"
        }
       },
       {
@@ -2709,7 +2711,7 @@
       "NASA MCD64A1 burned area (LP DAAC)",
       "NOAA GOES-R ABI Fire Detection (AWS Open Data)"
      ],
-     "checked_at": "2026-12-10T20:08Z"
+     "checked_at": "2026-12-11T21:23Z"
     }
    ]
   }
