@@ -1,7 +1,7 @@
 {
  "region": "madagascar",
  "name": "Madagascar",
- "data_end": "2026-12-10",
+ "data_end": "2026-12-11",
  "baseline": [
   2003,
   2022
@@ -848,18 +848,18 @@
  "current": {
   "y": 2026,
   "m": 12,
-  "days": 10,
-  "so_far": 459.0,
-  "typical_so_far": 792.0,
-  "typical_so_far_app": 792.0,
+  "days": 11,
+  "so_far": 476.7,
+  "typical_so_far": 863.5,
+  "typical_so_far_app": 863.5,
   "typical": 1513.4,
   "p10": 1133.4,
   "p90": 2130.2,
-  "projection": 877.1,
+  "projection": 835.5,
   "checkpoint": 10,
   "range": [
-   704.3,
-   1225.3
+   670.9,
+   1167.2
   ],
   "better": "projection",
   "reason": null,
