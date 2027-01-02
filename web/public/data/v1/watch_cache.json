@@ -1,6 +1,6 @@
 {
- "data_end": "2026-12-28",
- "generated": "2026-12-29T13:04:31.671Z",
+ "data_end": "2027-01-01",
+ "generated": "2027-01-02T11:45:09.471Z",
  "briefings": {
   "madagascar|responder": {
    "answer": "December 2026 has 317 fire-days (0.6× typical, typical is 537 fire-days), and November 2026 has 5,116 fire-days (1× typical, typical is 5,358 fire-days). The agentic check verdict is Not checkable yet because the MCD64A1 burned area is published 1–2 months after the month ends and Meteosat check is pending access.",
@@ -495,43 +495,43 @@
    ]
   },
   "sudan|responder": {
-   "answer": "December 2026 recorded 2,270 MODIS-equivalent fire-days, which is far below the typical 3,901 fire-days for December (0.6× typical). The agentic check verdict is \"Not checkable yet\" because MCD64A1 burned area is not yet published.",
+   "answer": "January 2027 recorded 43 MODIS-equivalent fire-days compared to the typical 72, and December 2026 recorded 2,406 fire-days compared to the typical 3,901. The agentic check verdict for January 2027 is Detection issue likely based on signal timing_shift, while December 2026 is Not checkable yet because MCD64A1 burned area is not_yet_published and geostationary data is pending_access.",
    "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
    "verified": true,
    "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-29T13:04:27.012Z",
+   "generated": "2027-01-02T11:45:05.016Z",
    "status": "Unusually low",
    "trace": [
     {
      "tool": "get_month",
      "args": {
       "region": "sudan",
-      "month": 12,
-      "year": 2026,
-      "mode": "longterm"
+      "year": 2027,
+      "mode": "longterm",
+      "month": 1
      },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":2270,\"range_90\":[2162,2373],\"typical_fire_days\":3901,\"baseli…",
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"January 2027\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–1 only, compared with the same days of baseline years\",\"fire_days\":43,\"range_90\":[37,50],\"typical_fire_days\":72,\"baseline\":\"2003–2022\",\"…",
      "result": {
       "region": "Sudan",
-      "month": "December 2026",
+      "month": "January 2027",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
-      "fire_days": 2270,
+      "month_to_date": "days 1–1 only, compared with the same days of baseline years",
+      "fire_days": 43,
       "range_90": [
-       2162,
-       2373
+       37,
+       50
       ],
-      "typical_fire_days": 3901,
+      "typical_fire_days": 72,
       "baseline": "2003–2022",
       "ratio_to_typical": 0.6,
-      "percentile": "below every year in the 2003–2022 baseline",
+      "percentile": "5th percentile",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
+      "rank_among_years_for_this_month": 20,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 1794,
-       "viirs": 14029
+       "modis": 14,
+       "viirs": 210
       },
       "flags": [
        "mtd",
@@ -545,78 +545,23 @@
      }
     },
     {
-     "tool": "get_agent_check",
-     "args": {
-      "year": 2026,
-      "region": "sudan",
-      "month": 12
-     },
-     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_viirs_vs…",
-     "result": {
-      "region": "Sudan",
-      "checks": [
-       {
-        "month": "2026-12",
-        "flag": "far below normal",
-        "verdict": "Not checkable yet",
-        "rule": "R5: no burned-area answer yet and no detection-issue evidence",
-        "detection_times": {
-         "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.825,
-         "night_share_vs_baseline": 1.091,
-         "mean_hour_shift_h": 0.09,
-         "baseline": "same month 2013–2019"
-        },
-        "burned_area": {
-         "signal": "not_yet_published",
-         "burned_km2": null,
-         "typical_km2": null,
-         "ratio": null,
-         "note": "MCD64A1 is published about 1–2 months after the month ends"
-        },
-        "geostationary": {
-         "signal": "pending_access",
-         "share_outside_polar_hours": null,
-         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
-        },
-        "sources": [
-         "NASA FIRMS (MODIS/VIIRS)",
-         "NASA MCD64A1 burned area (LP DAAC)"
-        ],
-        "checked_at": "2026-12-29T13:03Z"
-       }
-      ],
-      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
-     }
-    }
-   ]
-  },
-  "sudan|scientist": {
-   "answer": "In December 2026, Sudan recorded 2,270 MODIS-equivalent fire-days, which is 0.6× typical, while the baseline median for 2003–2022 is 3,901 fire-days with a 90% range of 2,162 to 2,373 fire-days. The agentic check verdict is Not checkable yet because burned area is not yet published and Meteosat data access is pending. Method: see the Proof page.",
-   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-   "verified": true,
-   "model": "gemini-3.5-flash-lite",
-   "generated": "2026-12-29T13:04:30.170Z",
-   "status": "Unusually low",
-   "trace": [
-    {
      "tool": "get_month",
      "args": {
-      "month": 12,
       "mode": "longterm",
       "region": "sudan",
-      "year": 2026
+      "year": 2026,
+      "month": 12
      },
-     "result_summary": "{\"region\":\"Sudan\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–undefined only, compared with the same days of baseline years\",\"fire_days\":2270,\"range_90\":[2162,2373],\"typical_fire_days\":3901,\"baseli…",
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":2406,\"range_90\":[2300,2514],\"typical_fire_days\":3901,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.6,\"percentile\":\"below every …",
      "result": {
       "region": "Sudan",
       "month": "December 2026",
       "unit": "MODIS-equivalent fire-days",
-      "month_to_date": "days 1–undefined only, compared with the same days of baseline years",
-      "fire_days": 2270,
+      "month_to_date": false,
+      "fire_days": 2406,
       "range_90": [
-       2162,
-       2373
+       2300,
+       2514
       ],
       "typical_fire_days": 3901,
       "baseline": "2003–2022",
@@ -624,19 +569,17 @@
       "percentile": "below every year in the 2003–2022 baseline",
       "return_period_years": null,
       "beyond_baseline_record": false,
-      "rank_among_years_for_this_month": 25,
+      "rank_among_years_for_this_month": 26,
       "too_little_fire_to_judge": false,
       "raw_hotspots": {
-       "modis": 1794,
-       "viirs": 14029
+       "modis": 1881,
+       "viirs": 14762
       },
       "flags": [
-       "mtd",
        "provisional"
       ],
       "caveats": [
        "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
-       "This month is not over yet, so it is compared with the same days in past years.",
        "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
       ]
      }
@@ -644,8 +587,6 @@
     {
      "tool": "get_agent_check",
      "args": {
-      "month": 12,
-      "year": 2026,
       "region": "sudan"
      },
      "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2026-12\",\"flag\":\"far below normal\",\"verdict\":\"Not checkable yet\",\"rule\":\"R5: no burned-area answer yet and no detection-issue evidence\",\"detection_times\":{\"signal\":\"no_timing_shift\",\"aqua_to_viirs_vs…",
@@ -659,9 +600,9 @@
         "rule": "R5: no burned-area answer yet and no detection-issue evidence",
         "detection_times": {
          "signal": "no_timing_shift",
-         "aqua_to_viirs_vs_baseline": 0.825,
-         "night_share_vs_baseline": 1.091,
-         "mean_hour_shift_h": 0.09,
+         "aqua_to_viirs_vs_baseline": 0.817,
+         "night_share_vs_baseline": 1.078,
+         "mean_hour_shift_h": 0.1,
          "baseline": "same month 2013–2019"
         },
         "burned_area": {
@@ -680,7 +621,174 @@
          "NASA FIRMS (MODIS/VIIRS)",
          "NASA MCD64A1 burned area (LP DAAC)"
         ],
-        "checked_at": "2026-12-29T13:03Z"
+        "checked_at": "2027-01-02T11:44Z"
+       },
+       {
+        "month": "2027-01",
+        "flag": "far below normal",
+        "verdict": "Detection issue likely",
+        "rule": "R3: detection times shifted",
+        "detection_times": {
+         "signal": "timing_shift",
+         "aqua_to_viirs_vs_baseline": 0.448,
+         "night_share_vs_baseline": 0.907,
+         "mean_hour_shift_h": 0.34,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "pending_access",
+         "share_outside_polar_hours": null,
+         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2027-01-02T11:44Z"
+       }
+      ],
+      "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."
+     }
+    }
+   ]
+  },
+  "sudan|scientist": {
+   "answer": "In January 2027 so far, Sudan recorded 43 MODIS-equivalent fire-days compared with the 2,003–2,022 baseline typical of 72, which is a ratio of 0.6 at the 5th percentile (90% range: 37 to 50). In December 2026, Sudan recorded 2,406 MODIS-equivalent fire-days compared with the baseline typical of 3,901, which is a ratio of 0.6 and below every year in the 2003–2022 baseline (90% range: 2,300 to 2,514). These numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale, with baseline 2003–2022. The agentic check verdict is Detection issue likely, with main evidence being detection times shifted, aqua to viirs vs baseline 0.448, mean hour shift h 0.34, night share vs baseline 0.907. Method: see the Proof page.",
+   "caveat": "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+   "verified": true,
+   "model": "gemini-3.5-flash-lite",
+   "generated": "2027-01-02T11:45:07.970Z",
+   "status": "Unusually low",
+   "trace": [
+    {
+     "tool": "get_month",
+     "args": {
+      "month": 1,
+      "region": "sudan",
+      "year": 2027,
+      "mode": "longterm"
+     },
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"January 2027\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":\"days 1–1 only, compared with the same days of baseline years\",\"fire_days\":43,\"range_90\":[37,50],\"typical_fire_days\":72,\"baseline\":\"2003–2022\",\"…",
+     "result": {
+      "region": "Sudan",
+      "month": "January 2027",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": "days 1–1 only, compared with the same days of baseline years",
+      "fire_days": 43,
+      "range_90": [
+       37,
+       50
+      ],
+      "typical_fire_days": 72,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 0.6,
+      "percentile": "5th percentile",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 20,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 14,
+       "viirs": 210
+      },
+      "flags": [
+       "mtd",
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "This month is not over yet, so it is compared with the same days in past years.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ]
+     }
+    },
+    {
+     "tool": "get_month",
+     "args": {
+      "year": 2026,
+      "month": 12,
+      "region": "sudan",
+      "mode": "longterm"
+     },
+     "result_summary": "{\"region\":\"Sudan\",\"month\":\"December 2026\",\"unit\":\"MODIS-equivalent fire-days\",\"month_to_date\":false,\"fire_days\":2406,\"range_90\":[2300,2514],\"typical_fire_days\":3901,\"baseline\":\"2003–2022\",\"ratio_to_typical\":0.6,\"percentile\":\"below every …",
+     "result": {
+      "region": "Sudan",
+      "month": "December 2026",
+      "unit": "MODIS-equivalent fire-days",
+      "month_to_date": false,
+      "fire_days": 2406,
+      "range_90": [
+       2300,
+       2514
+      ],
+      "typical_fire_days": 3901,
+      "baseline": "2003–2022",
+      "ratio_to_typical": 0.6,
+      "percentile": "below every year in the 2003–2022 baseline",
+      "return_period_years": null,
+      "beyond_baseline_record": false,
+      "rank_among_years_for_this_month": 26,
+      "too_little_fire_to_judge": false,
+      "raw_hotspots": {
+       "modis": 1881,
+       "viirs": 14762
+      },
+      "flags": [
+       "provisional"
+      ],
+      "caveats": [
+       "This month is provisional: it uses NASA’s quick-look data, which can change when the final data arrive about five months later.",
+       "All numbers are MODIS-equivalent fire-days: one ~36 km² tile with at least one fire on one day, on the old satellite’s scale."
+      ]
+     }
+    },
+    {
+     "tool": "get_agent_check",
+     "args": {
+      "year": 2027,
+      "region": "sudan",
+      "month": 1
+     },
+     "result_summary": "{\"region\":\"Sudan\",\"checks\":[{\"month\":\"2027-01\",\"flag\":\"far below normal\",\"verdict\":\"Detection issue likely\",\"rule\":\"R3: detection times shifted\",\"detection_times\":{\"signal\":\"timing_shift\",\"aqua_to_viirs_vs_baseline\":0.448,\"night_share_vs…",
+     "result": {
+      "region": "Sudan",
+      "checks": [
+       {
+        "month": "2027-01",
+        "flag": "far below normal",
+        "verdict": "Detection issue likely",
+        "rule": "R3: detection times shifted",
+        "detection_times": {
+         "signal": "timing_shift",
+         "aqua_to_viirs_vs_baseline": 0.448,
+         "night_share_vs_baseline": 0.907,
+         "mean_hour_shift_h": 0.34,
+         "baseline": "same month 2013–2019"
+        },
+        "burned_area": {
+         "signal": "not_yet_published",
+         "burned_km2": null,
+         "typical_km2": null,
+         "ratio": null,
+         "note": "MCD64A1 is published about 1–2 months after the month ends"
+        },
+        "geostationary": {
+         "signal": "pending_access",
+         "share_outside_polar_hours": null,
+         "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+        },
+        "sources": [
+         "NASA FIRMS (MODIS/VIIRS)",
+         "NASA MCD64A1 burned area (LP DAAC)"
+        ],
+        "checked_at": "2027-01-02T11:44Z"
        }
       ],
       "how": "Fixed rules decide the verdict from the three tool signals; the AI only explains it. Burned area is published 1–2 months after the month ends."

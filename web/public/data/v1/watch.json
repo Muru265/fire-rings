@@ -1,6 +1,6 @@
 {
  "version": "v1",
- "data_end": "2026-12-31",
+ "data_end": "2027-01-01",
  "rules": {
   "alert_pct": 95,
   "far_above_pct": 90,
@@ -170,6 +170,34 @@
    "status": "Unusually low",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 3.8,
+     "lo": 2.4,
+     "hi": 5.3,
+     "median": 2.2,
+     "ratio": 1.71,
+     "pct": [
+      48,
+      76
+     ],
+     "return_period": 2.6,
+     "beyond_record": false,
+     "guard": true,
+     "flags": [
+      "mtd",
+      "provisional",
+      "uncertain"
+     ],
+     "status": "Normal",
+     "rule": "low_activity_guard",
+     "rule_text": "too little fire to judge (typical value under 5 and this value under 10) — no alarm"
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -197,13 +225,15 @@
     }
    ],
    "flags": [
-    "provisional"
+    "mtd",
+    "provisional",
+    "uncertain"
    ],
    "relevant_for": "agriculture and air-quality agencies, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 1345,
-    "expected_72h": 260.3,
+    "month": "Jan",
+    "median_monthly_detections": 609,
+    "expected_72h": 117.9,
     "baseline": [
      2013,
      2022
@@ -391,7 +421,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2027-01-01T13:12Z"
+        "checked_at": "2027-01-02T11:44Z"
        }
       },
       {
@@ -446,7 +476,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2027-01-01T13:12Z"
+     "checked_at": "2027-01-02T11:44Z"
     }
    ]
   },
@@ -454,6 +484,33 @@
    "name": "Madagascar",
    "status": "Unusually low",
    "checks": [
+    {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 13.7,
+     "lo": 10.8,
+     "hi": 16.4,
+     "median": 7.5,
+     "ratio": 1.82,
+     "pct": [
+      57,
+      81
+     ],
+     "return_period": 3.2,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional"
+     ],
+     "status": "Normal",
+     "rule": null,
+     "rule_text": null
+    },
     {
      "id": "last_full",
      "label": "Last full month",
@@ -482,13 +539,14 @@
     }
    ],
    "flags": [
+    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services, land managers and conservation teams, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 13044,
-    "expected_72h": 2524.5,
+    "month": "Jan",
+    "median_monthly_detections": 2208,
+    "expected_72h": 427.4,
     "baseline": [
      2013,
      2022
@@ -677,7 +735,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2027-01-01T13:12Z"
+        "checked_at": "2027-01-02T11:44Z"
        }
       },
       {
@@ -734,7 +792,7 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2027-01-01T13:12Z"
+     "checked_at": "2027-01-02T11:44Z"
     }
    ]
   },
@@ -742,6 +800,34 @@
    "name": "SE Australia (NSW + VIC)",
    "status": "Normal",
    "checks": [
+    {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 11.6,
+     "lo": 7.9,
+     "hi": 15.1,
+     "median": 2.7,
+     "ratio": 4.24,
+     "pct": [
+      76,
+      86
+     ],
+     "return_period": 5.3,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional",
+      "uncertain"
+     ],
+     "status": "Normal",
+     "rule": null,
+     "rule_text": null
+    },
     {
      "id": "last_full",
      "label": "Last full month",
@@ -770,13 +856,15 @@
     }
    ],
    "flags": [
-    "provisional"
+    "mtd",
+    "provisional",
+    "uncertain"
    ],
    "relevant_for": "fire services and land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 2580,
-    "expected_72h": 499.3,
+    "month": "Jan",
+    "median_monthly_detections": 4099,
+    "expected_72h": 793.4,
     "baseline": [
      2013,
      2022
@@ -910,6 +998,33 @@
    "status": "Normal",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 0.2,
+     "lo": 0.0,
+     "hi": 0.5,
+     "median": 0.0,
+     "ratio": null,
+     "pct": [
+      95,
+      95
+     ],
+     "return_period": null,
+     "beyond_record": true,
+     "guard": true,
+     "flags": [
+      "mtd",
+      "provisional"
+     ],
+     "status": "Normal",
+     "rule": "low_activity_guard",
+     "rule_text": "too little fire to judge (typical value under 5 and this value under 10) — no alarm"
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -938,13 +1053,14 @@
    ],
    "flags": [
     "low_activity",
+    "mtd",
     "provisional"
    ],
    "relevant_for": "land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 7,
-    "expected_72h": 1.4,
+    "month": "Jan",
+    "median_monthly_detections": 1,
+    "expected_72h": 0.2,
     "baseline": [
      2013,
      2022
@@ -1066,6 +1182,33 @@
    "status": "Normal",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 47.2,
+     "lo": 37.7,
+     "hi": 56.4,
+     "median": 3.8,
+     "ratio": 12.41,
+     "pct": [
+      86,
+      95
+     ],
+     "return_period": 10.5,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional"
+     ],
+     "status": "Normal",
+     "rule": null,
+     "rule_text": null
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -1093,13 +1236,14 @@
     }
    ],
    "flags": [
+    "mtd",
     "provisional"
    ],
    "relevant_for": "fire services and land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 6797,
-    "expected_72h": 1315.5,
+    "month": "Jan",
+    "median_monthly_detections": 2712,
+    "expected_72h": 525.0,
     "baseline": [
      2013,
      2022
@@ -1239,6 +1383,34 @@
    "status": "Normal",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 12.1,
+     "lo": 8.9,
+     "hi": 15.1,
+     "median": 4.0,
+     "ratio": 3.02,
+     "pct": [
+      76,
+      90
+     ],
+     "return_period": 5.9,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional",
+      "uncertain"
+     ],
+     "status": "Normal",
+     "rule": null,
+     "rule_text": null
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -1266,13 +1438,15 @@
     }
    ],
    "flags": [
-    "provisional"
+    "mtd",
+    "provisional",
+    "uncertain"
    ],
    "relevant_for": "fire services, forest departments and land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 916,
-    "expected_72h": 177.3,
+    "month": "Jan",
+    "median_monthly_detections": 2812,
+    "expected_72h": 544.3,
     "baseline": [
      2013,
      2022
@@ -1420,6 +1594,34 @@
    "status": "Normal",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 3.1,
+     "lo": 2.0,
+     "hi": 4.2,
+     "median": 2.5,
+     "ratio": 1.22,
+     "pct": [
+      43,
+      62
+     ],
+     "return_period": 2.1,
+     "beyond_record": false,
+     "guard": true,
+     "flags": [
+      "mtd",
+      "provisional",
+      "uncertain"
+     ],
+     "status": "Normal",
+     "rule": "low_activity_guard",
+     "rule_text": "too little fire to judge (typical value under 5 and this value under 10) — no alarm"
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -1447,13 +1649,15 @@
     }
    ],
    "flags": [
-    "provisional"
+    "mtd",
+    "provisional",
+    "uncertain"
    ],
    "relevant_for": "fire services, land managers and conservation teams, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 4386,
-    "expected_72h": 849.0,
+    "month": "Jan",
+    "median_monthly_detections": 1154,
+    "expected_72h": 223.3,
     "baseline": [
      2013,
      2022
@@ -1605,6 +1809,33 @@
    "status": "Unusually low",
    "checks": [
     {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 43.0,
+     "lo": 36.5,
+     "hi": 49.8,
+     "median": 71.9,
+     "ratio": 0.6,
+     "pct": [
+      5,
+      5
+     ],
+     "return_period": null,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional"
+     ],
+     "status": "Unusually low",
+     "rule": "far_below_normal",
+     "rule_text": "far below normal: below the 10th percentile (P10) even at the high end of our uncertainty"
+    },
+    {
      "id": "last_full",
      "label": "Last full month",
      "y": 2026,
@@ -1632,13 +1863,14 @@
     }
    ],
    "flags": [
+    "mtd",
     "provisional"
    ],
    "relevant_for": "land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 27422,
-    "expected_72h": 5307.4,
+    "month": "Jan",
+    "median_monthly_detections": 14896,
+    "expected_72h": 2883.0,
     "baseline": [
      2013,
      2022
@@ -1853,7 +2085,7 @@
          "night_share_x": 3.098,
          "hour_shift_h": 0.198
         },
-        "checked_at": "2027-01-01T13:12Z"
+        "checked_at": "2027-01-02T11:44Z"
        }
       },
       {
@@ -1910,7 +2142,120 @@
       "NASA FIRMS (MODIS/VIIRS)",
       "NASA MCD64A1 burned area (LP DAAC)"
      ],
-     "checked_at": "2027-01-01T13:12Z"
+     "checked_at": "2027-01-02T11:44Z"
+    },
+    {
+     "region": "sudan",
+     "month": "2027-01",
+     "flag": "far below normal",
+     "direction": "down",
+     "kind": "current",
+     "check": "mtd",
+     "status": "Unusually low",
+     "verdict": "Detection issue likely",
+     "rule": "R3: detection times shifted",
+     "signals": {
+      "detection_times": "timing_shift",
+      "burned_area": "not_yet_published",
+      "geostationary": "pending_access"
+     },
+     "evidence": [
+      "Detection times: Aqua÷VIIRS ×0.448, night share ×0.907 vs same month 2013–2019; mean VIIRS hour +0.34 h → shift.",
+      "Burned area (MCD64A1): not yet published for this month.",
+      "Geostationary: Meteosat check ready — waiting for data access."
+     ],
+     "trace": [
+      {
+       "step": 1,
+       "tool": "check_detection_times",
+       "input": {
+        "region": "sudan",
+        "month": "2027-01"
+       },
+       "result": {
+        "tool": "check_detection_times",
+        "source": "NASA FIRMS (MODIS/VIIRS)",
+        "month": "2027-01",
+        "baseline": "same month 2013–2019",
+        "signal": "timing_shift",
+        "reasons": [
+         "aqua_viirs",
+         "mean_hour"
+        ],
+        "viirs_day_celldays": 87,
+        "baseline_years": 7,
+        "aqua_viirs": 0.138,
+        "aqua_viirs_baseline": 0.308,
+        "aqua_viirs_rel": 0.448,
+        "night_share": 0.346,
+        "night_share_baseline": 0.381,
+        "night_share_rel": 0.907,
+        "mean_hour": 13.68,
+        "mean_hour_baseline": 13.34,
+        "mean_hour_shift": 0.34,
+        "thresholds": {
+         "aqua_viirs_x": 2.062,
+         "night_share_x": 3.098,
+         "hour_shift_h": 0.198
+        },
+        "checked_at": "2027-01-02T11:44Z"
+       }
+      },
+      {
+       "step": 2,
+       "tool": "check_burned_area",
+       "input": {
+        "region": "sudan",
+        "month": "2027-01",
+        "direction": "down"
+       },
+       "result": {
+        "tool": "check_burned_area",
+        "source": "NASA MCD64A1 burned area (LP DAAC)",
+        "product": "MCD64A1 C6.1",
+        "month": "2027-01",
+        "baseline": "median of 01 in 2003–2022",
+        "baseline_years": 20,
+        "signal": "not_yet_published",
+        "note": "MCD64A1 is published about 1–2 months after the month ends"
+       }
+      },
+      {
+       "step": 3,
+       "tool": "check_geostationary",
+       "input": {
+        "region": "sudan",
+        "month": "2027-01"
+       },
+       "result": {
+        "tool": "check_geostationary",
+        "instrument": "Meteosat SEVIRI (LSA SAF FRP-PIXEL)",
+        "source": "EUMETSAT LSA SAF [FRPPixel, LSA-502]",
+        "month": "2027-01",
+        "signal": "pending_access",
+        "note": "Meteosat check ready — waiting for data access (LSA SAF login)"
+       }
+      },
+      {
+       "step": 4,
+       "tool": "verdict_rules",
+       "input": {
+        "direction": "down",
+        "A": "timing_shift",
+        "B": "not_yet_published",
+        "C": "pending_access"
+       },
+       "result": {
+        "verdict": "Detection issue likely",
+        "rule": "R3: detection times shifted"
+       }
+      }
+     ],
+     "sources": [
+      "NASA FIRMS (MODIS/VIIRS)",
+      "NASA MCD64A1 burned area (LP DAAC)"
+     ],
+     "checked_at": "2027-01-02T11:44Z"
     }
    ]
   },
@@ -1918,6 +2263,34 @@
    "name": "Mato Grosso, Brazil",
    "status": "Normal",
    "checks": [
+    {
+     "id": "mtd",
+     "label": "This month so far",
+     "y": 2027,
+     "m": 1,
+     "month": "Jan 2027",
+     "days": 1,
+     "value": 6.3,
+     "lo": 2.8,
+     "hi": 10.9,
+     "median": 6.1,
+     "ratio": 1.03,
+     "pct": [
+      33,
+      52
+     ],
+     "return_period": 1.7,
+     "beyond_record": false,
+     "guard": false,
+     "flags": [
+      "mtd",
+      "provisional",
+      "uncertain"
+     ],
+     "status": "Normal",
+     "rule": null,
+     "rule_text": null
+    },
     {
      "id": "last_full",
      "label": "Last full month",
@@ -1946,13 +2319,15 @@
     }
    ],
    "flags": [
-    "provisional"
+    "mtd",
+    "provisional",
+    "uncertain"
    ],
    "relevant_for": "fire services, environmental agencies and land managers, researchers and journalists",
    "live_expected": {
-    "month": "Dec",
-    "median_monthly_detections": 2534,
-    "expected_72h": 490.5,
+    "month": "Jan",
+    "median_monthly_detections": 1312,
+    "expected_72h": 253.9,
     "baseline": [
      2013,
      2022
